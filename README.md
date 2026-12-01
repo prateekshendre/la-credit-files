@@ -11,7 +11,25 @@ By Prateek Shendre. Over four years in structured credit risk and analytics at T
 |---|-------|------|--------|
 | 01 | LA runs more credit than you think | SEC Form ADV (registered adviser roster, Nov 2026) | Published Nov 17, 2026 |
 | 02 | Inside Ares Capital's loan book | ARCC Form 10-Q, Sep 30, 2026 | Published Nov 24, 2026 |
-| 03 | Same loan, different price across BDCs | BDC schedules of investments | Planned |
+| 03 | Same loan, different price | Schedules of investments of 6 BDCs, Sep 30, 2026 | Published Dec 1, 2026 |
+
+## Episode 03 at a glance
+
+- Six BDCs, three managed from LA (Ares Capital, Oaktree Specialty Lending, BlackRock TCP Capital), plus Blue Owl Capital Corp, Blackstone Secured Lending and Kayne Anderson BDC.
+- **109** identical term loans are held by two or more of them: **$11.0B** of principal. Same loan = same borrower, lien, SOFR spread and maturity month.
+- The median gap between the highest and lowest mark on the same loan is **0.8 cents** on the dollar. 17 loans carry the exact same price; 100 of 109 are within 3 cents.
+- Gaps triple under stress: 1.0 cent on average when every holder marks at 95 or above, 3.1 cents when anyone is below 95.
+- Biggest gaps: Balrog (Bakemark) second lien, Ares 71.2 vs Blue Owl 60.2; Cornerstone OnDemand (Santa Monica) second lien, Ares 64.0 vs Blue Owl 56.5, a $12.0M difference on Blue Owl's $160.4M.
+- Ares vs Oaktree on 22 shared loans: Ares higher on 11, Oaktree on 10, 1 tie. Ares marks about 0.47 cents above other holders on average.
+
+Data: `e03/data/shared_loans_q3_2026.json` (sources, method and every matched loan with each holder's principal, fair value and cost, $M). Build: `python3 e03/build.py`.
+
+## Method (Episode 03)
+
+- Inline XBRL facts from each filing's Sep 30, 2026 schedule of investments: `InvestmentOwnedAtFairValue`, `InvestmentOwnedAtCost`, `InvestmentOwnedBalancePrincipalAmount`, one row per `InvestmentIdentifierAxis` member. USD principal only.
+- Spread and maturity read from each schedule row. Revolvers and delayed draw loans excluded; at least $1M principal per holder.
+- Mark = fair value / principal x 100. Borrower names normalized by rule and the largest gaps checked by hand against the filings; some genuine matches may be missed.
+- Filings: ARCC 10-Q (Oct 27, 2026), OBDC 10-Q (Nov 4), BXSL 10-Q (Nov 4), TCPC 10-Q (Nov 5), KBDC 10-Q (Nov 5), OCSL 10-K (Nov 17; fiscal year ends Sep 30).
 
 ## Episode 02 at a glance
 

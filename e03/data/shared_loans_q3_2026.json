@@ -1,0 +1,2689 @@
+{
+ "_source": "Schedules of investments as of Sep 30, 2026 from SEC EDGAR: Ares Capital (ARCC) 10-Q filed Oct 27, 2026 (0001628280-26-067383); Blue Owl Capital Corp (OBDC) 10-Q filed Nov 4, 2026 (0001655888-26-000069); Blackstone Secured Lending (BXSL) 10-Q filed Nov 4, 2026 (0001736035-26-000020); BlackRock TCP Capital (TCPC) 10-Q filed Nov 5, 2026 (0001193125-26-448640); Kayne Anderson BDC (KBDC) 10-Q filed Nov 5, 2026 (0001193125-26-449830); Oaktree Specialty Lending (OCSL) 10-K filed Nov 17, 2026 (0001414932-26-000023).",
+ "_method": "Parsed inline XBRL facts (InvestmentOwnedAtFairValue, InvestmentOwnedAtCost, InvestmentOwnedBalancePrincipalAmount) per InvestmentIdentifierAxis member at Sep 30, 2026, USD principal only. Same loan = same borrower name (normalized), same lien, same SOFR spread and same maturity month. Term loans only (revolvers and delayed draws excluded), at least $1M principal per holder. Mark = fair value / principal x 100 (cents on the dollar). $ in millions.",
+ "managers": {
+  "ARCC": {
+   "name": "Ares Capital",
+   "manager": "Ares Management",
+   "hq": "Century City, LA",
+   "la": true
+  },
+  "OCSL": {
+   "name": "Oaktree Specialty Lending",
+   "manager": "Oaktree",
+   "hq": "Downtown LA",
+   "la": true
+  },
+  "TCPC": {
+   "name": "BlackRock TCP Capital",
+   "manager": "BlackRock TCP",
+   "hq": "Santa Monica",
+   "la": true
+  },
+  "OBDC": {
+   "name": "Blue Owl Capital Corp",
+   "manager": "Blue Owl",
+   "hq": "New York",
+   "la": false
+  },
+  "BXSL": {
+   "name": "Blackstone Secured Lending",
+   "manager": "Blackstone",
+   "hq": "New York",
+   "la": false
+  },
+  "KBDC": {
+   "name": "Kayne Anderson BDC",
+   "manager": "Kayne Anderson",
+   "hq": "Houston",
+   "la": false
+  }
+ },
+ "loans": [
+  {
+   "name": "AI Titan Parent",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2031-08",
+   "holders": {
+    "ARCC": {
+     "par": 7.3,
+     "fv": 7.2,
+     "cost": 7.3
+    },
+    "OBDC": {
+     "par": 7.89,
+     "fv": 7.77,
+     "cost": 7.72
+    },
+    "BXSL": {
+     "par": 4.55,
+     "fv": 4.5,
+     "cost": 4.51
+    }
+   },
+   "marks": {
+    "ARCC": 98.63013698630138,
+    "OBDC": 98.47908745247148,
+    "BXSL": 98.9010989010989
+   },
+   "gap": 0.4220114486274298
+  },
+  {
+   "name": "Anaplan",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2029-06",
+   "holders": {
+    "ARCC": {
+     "par": 5.8,
+     "fv": 5.7,
+     "cost": 5.8
+    },
+    "OBDC": {
+     "par": 63.27,
+     "fv": 62.96,
+     "cost": 63.27
+    },
+    "BXSL": {
+     "par": 24.06,
+     "fv": 23.82,
+     "cost": 23.95
+    }
+   },
+   "marks": {
+    "ARCC": 98.27586206896552,
+    "OBDC": 99.51003635214161,
+    "BXSL": 99.00249376558604
+   },
+   "gap": 1.2341742831760882
+  },
+  {
+   "name": "Auctane",
+   "lien": "1L",
+   "spread": 5.75,
+   "maturity": "2033-06",
+   "holders": {
+    "ARCC": {
+     "par": 245.3,
+     "fv": 241.6,
+     "cost": 245.3
+    },
+    "OBDC": {
+     "par": 24.63,
+     "fv": 24.44,
+     "cost": 24.27
+    },
+    "BXSL": {
+     "par": 281.57,
+     "fv": 278.75,
+     "cost": 275.79
+    },
+    "OCSL": {
+     "par": 28.99,
+     "fv": 28.59,
+     "cost": 28.58
+    }
+   },
+   "marks": {
+    "ARCC": 98.49164288626172,
+    "OBDC": 99.22858302882665,
+    "BXSL": 98.99847284866996,
+    "OCSL": 98.62021386685065
+   },
+   "gap": 0.7369401425649329
+  },
+  {
+   "name": "Banyan Software Holdings",
+   "lien": "1L",
+   "spread": 5.5,
+   "maturity": "2031-01",
+   "holders": {
+    "ARCC": {
+     "par": 161.5,
+     "fv": 161.5,
+     "cost": 161.5
+    },
+    "BXSL": {
+     "par": 15.96,
+     "fv": 15.92,
+     "cost": 15.85
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 99.74937343358395
+   },
+   "gap": 0.2506265664160452
+  },
+  {
+   "name": "Banyan Software Holdings",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2031-01",
+   "holders": {
+    "ARCC": {
+     "par": 4.1,
+     "fv": 4.1,
+     "cost": 4.1
+    },
+    "BXSL": {
+     "par": 4.72,
+     "fv": 4.61,
+     "cost": 4.7
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 97.66949152542375
+   },
+   "gap": 2.3305084745762485
+  },
+  {
+   "name": "Businessolver.com",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2032-12",
+   "holders": {
+    "ARCC": {
+     "par": 28.0,
+     "fv": 27.7,
+     "cost": 28.0
+    },
+    "BXSL": {
+     "par": 5.12,
+     "fv": 5.08,
+     "cost": 5.08
+    }
+   },
+   "marks": {
+    "ARCC": 98.92857142857142,
+    "BXSL": 99.21875
+   },
+   "gap": 0.2901785714285836
+  },
+  {
+   "name": "Centralsquare Technologies",
+   "lien": "1L",
+   "spread": 6.0,
+   "maturity": "2030-04",
+   "holders": {
+    "ARCC": {
+     "par": 143.7,
+     "fv": 143.7,
+     "cost": 143.7
+    },
+    "OCSL": {
+     "par": 13.07,
+     "fv": 12.77,
+     "cost": 12.89
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OCSL": 97.70466717674063
+   },
+   "gap": 2.295332823259372
+  },
+  {
+   "name": "Cornerstone OnDemand",
+   "lien": "2L",
+   "spread": 6.5,
+   "maturity": "2029-10",
+   "holders": {
+    "ARCC": {
+     "par": 137.5,
+     "fv": 88.0,
+     "cost": 137.5
+    },
+    "OBDC": {
+     "par": 160.42,
+     "fv": 90.64,
+     "cost": 154.97
+    }
+   },
+   "marks": {
+    "ARCC": 64.0,
+    "OBDC": 56.501683081909995
+   },
+   "gap": 7.498316918090005
+  },
+  {
+   "name": "Coupa Holdings",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2030-02",
+   "holders": {
+    "ARCC": {
+     "par": 9.7,
+     "fv": 9.4,
+     "cost": 9.7
+    },
+    "OBDC": {
+     "par": 1.68,
+     "fv": 1.66,
+     "cost": 1.66
+    },
+    "OCSL": {
+     "par": 14.03,
+     "fv": 13.68,
+     "cost": 13.85
+    }
+   },
+   "marks": {
+    "ARCC": 96.90721649484537,
+    "OBDC": 98.80952380952381,
+    "OCSL": 97.50534568781184
+   },
+   "gap": 1.9023073146784384
+  },
+  {
+   "name": "Denali Holdco LLC",
+   "lien": "1L",
+   "spread": 4.25,
+   "maturity": "2032-08",
+   "holders": {
+    "ARCC": {
+     "par": 50.5,
+     "fv": 50.0,
+     "cost": 50.0
+    },
+    "BXSL": {
+     "par": 16.79,
+     "fv": 16.58,
+     "cost": 16.65
+    }
+   },
+   "marks": {
+    "ARCC": 99.00990099009901,
+    "BXSL": 98.74925550923169
+   },
+   "gap": 0.26064548086732486
+  },
+  {
+   "name": "Diligent Corporation",
+   "lien": "1L",
+   "spread": 8.42,
+   "maturity": "2030-08",
+   "holders": {
+    "ARCC": {
+     "par": 3.6,
+     "fv": 3.4,
+     "cost": 3.6
+    },
+    "BXSL": {
+     "par": 8.79,
+     "fv": 8.35,
+     "cost": 8.77
+    }
+   },
+   "marks": {
+    "ARCC": 94.44444444444444,
+    "BXSL": 94.99431171786121
+   },
+   "gap": 0.5498672734167656
+  },
+  {
+   "name": "Diligent Corporation",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2030-08",
+   "holders": {
+    "ARCC": {
+     "par": 20.1,
+     "fv": 19.5,
+     "cost": 20.0
+    },
+    "BXSL": {
+     "par": 49.68,
+     "fv": 47.2,
+     "cost": 49.56
+    }
+   },
+   "marks": {
+    "ARCC": 97.01492537313432,
+    "BXSL": 95.00805152979068
+   },
+   "gap": 2.006873843343641
+  },
+  {
+   "name": "Einstein Parent",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2031-01",
+   "holders": {
+    "ARCC": {
+     "par": 45.9,
+     "fv": 45.9,
+     "cost": 45.9
+    },
+    "OBDC": {
+     "par": 43.39,
+     "fv": 42.84,
+     "cost": 43.03
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 98.73242682645773
+   },
+   "gap": 1.2675731735422744
+  },
+  {
+   "name": "Flexera Software LLC",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2032-08",
+   "holders": {
+    "ARCC": {
+     "par": 139.1,
+     "fv": 136.2,
+     "cost": 139.1
+    },
+    "OBDC": {
+     "par": 17.56,
+     "fv": 17.39,
+     "cost": 17.53
+    },
+    "BXSL": {
+     "par": 32.23,
+     "fv": 31.01,
+     "cost": 32.15
+    }
+   },
+   "marks": {
+    "ARCC": 97.91516894320633,
+    "OBDC": 99.03189066059227,
+    "BXSL": 96.21470679491159
+   },
+   "gap": 2.8171838656806756
+  },
+  {
+   "name": "GI Ranger Intermediate LLC",
+   "lien": "1L",
+   "spread": 6.0,
+   "maturity": "2028-10",
+   "holders": {
+    "ARCC": {
+     "par": 12.9,
+     "fv": 10.5,
+     "cost": 12.9
+    },
+    "OBDC": {
+     "par": 24.44,
+     "fv": 18.63,
+     "cost": 23.97
+    },
+    "BXSL": {
+     "par": 17.11,
+     "fv": 14.31,
+     "cost": 17.02
+    }
+   },
+   "marks": {
+    "ARCC": 81.3953488372093,
+    "OBDC": 76.22749590834697,
+    "BXSL": 83.63530099357102
+   },
+   "gap": 7.407805085224055
+  },
+  {
+   "name": "Hyland Software",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2030-09",
+   "holders": {
+    "ARCC": {
+     "par": 226.8,
+     "fv": 226.8,
+     "cost": 225.9
+    },
+    "OBDC": {
+     "par": 65.63,
+     "fv": 64.31,
+     "cost": 65.63
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 97.98872466859669
+   },
+   "gap": 2.0112753314033114
+  },
+  {
+   "name": "Icefall Parent",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2030-01",
+   "holders": {
+    "ARCC": {
+     "par": 1.6,
+     "fv": 1.6,
+     "cost": 1.6
+    },
+    "OBDC": {
+     "par": 4.2,
+     "fv": 4.19,
+     "cost": 4.2
+    },
+    "BXSL": {
+     "par": 39.63,
+     "fv": 39.63,
+     "cost": 39.23
+    },
+    "OCSL": {
+     "par": 17.95,
+     "fv": 17.85,
+     "cost": 17.89
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 99.76190476190476,
+    "BXSL": 100.0,
+    "OCSL": 99.44289693593316
+   },
+   "gap": 0.5571030640668369
+  },
+  {
+   "name": "IQN Holding Corp.",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2029-05",
+   "holders": {
+    "ARCC": {
+     "par": 1.4,
+     "fv": 1.4,
+     "cost": 1.4
+    },
+    "BXSL": {
+     "par": 4.96,
+     "fv": 4.86,
+     "cost": 4.94
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 97.98387096774194
+   },
+   "gap": 2.016129032258064
+  },
+  {
+   "name": "Jeppesen Holdings",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2032-11",
+   "holders": {
+    "ARCC": {
+     "par": 14.1,
+     "fv": 13.9,
+     "cost": 14.1
+    },
+    "BXSL": {
+     "par": 64.41,
+     "fv": 63.74,
+     "cost": 63.97
+    },
+    "OCSL": {
+     "par": 10.88,
+     "fv": 10.82,
+     "cost": 10.83
+    }
+   },
+   "marks": {
+    "ARCC": 98.58156028368795,
+    "BXSL": 98.95978885266263,
+    "OCSL": 99.4485294117647
+   },
+   "gap": 0.8669691280767466
+  },
+  {
+   "name": "Ministry Brands Holdings",
+   "lien": "1L",
+   "spread": 5.5,
+   "maturity": "2028-12",
+   "holders": {
+    "ARCC": {
+     "par": 38.3,
+     "fv": 37.1,
+     "cost": 38.3
+    },
+    "OBDC": {
+     "par": 11.79,
+     "fv": 11.64,
+     "cost": 11.6
+    }
+   },
+   "marks": {
+    "ARCC": 96.8668407310705,
+    "OBDC": 98.72773536895676
+   },
+   "gap": 1.8608946378862612
+  },
+  {
+   "name": "ML Holdco",
+   "lien": "1L",
+   "spread": 4.25,
+   "maturity": "2032-10",
+   "holders": {
+    "ARCC": {
+     "par": 90.3,
+     "fv": 88.5,
+     "cost": 90.3
+    },
+    "BXSL": {
+     "par": 1.15,
+     "fv": 1.15,
+     "cost": 1.15
+    }
+   },
+   "marks": {
+    "ARCC": 98.00664451827242,
+    "BXSL": 100.0
+   },
+   "gap": 1.9933554817275763
+  },
+  {
+   "name": "MRI Software LLC",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2028-02",
+   "holders": {
+    "ARCC": {
+     "par": 12.1,
+     "fv": 12.0,
+     "cost": 12.1
+    },
+    "BXSL": {
+     "par": 101.3,
+     "fv": 97.79,
+     "cost": 101.1
+    },
+    "OCSL": {
+     "par": 56.35,
+     "fv": 55.3,
+     "cost": 56.18
+    }
+   },
+   "marks": {
+    "ARCC": 99.17355371900827,
+    "BXSL": 96.53504442250741,
+    "OCSL": 98.13664596273291
+   },
+   "gap": 2.6385092965008567
+  },
+  {
+   "name": "Namecheap",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2033-05",
+   "holders": {
+    "ARCC": {
+     "par": 13.5,
+     "fv": 13.5,
+     "cost": 13.5
+    },
+    "BXSL": {
+     "par": 12.93,
+     "fv": 12.78,
+     "cost": 12.79
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 98.83990719257541
+   },
+   "gap": 1.16009280742459
+  },
+  {
+   "name": "Optimizely North America Inc.",
+   "lien": "1L",
+   "spread": 5.5,
+   "maturity": "2031-10",
+   "holders": {
+    "ARCC": {
+     "par": 5.6,
+     "fv": 5.3,
+     "cost": 5.6
+    },
+    "BXSL": {
+     "par": 8.18,
+     "fv": 7.78,
+     "cost": 8.11
+    },
+    "OCSL": {
+     "par": 11.34,
+     "fv": 10.75,
+     "cost": 11.25
+    }
+   },
+   "marks": {
+    "ARCC": 94.64285714285715,
+    "BXSL": 95.11002444987776,
+    "OCSL": 94.79717813051145
+   },
+   "gap": 0.4671673070206026
+  },
+  {
+   "name": "PDI TA Holdings",
+   "lien": "1L",
+   "spread": 6.0,
+   "maturity": "2031-02",
+   "holders": {
+    "ARCC": {
+     "par": 8.9,
+     "fv": 8.3,
+     "cost": 8.9
+    },
+    "BXSL": {
+     "par": 47.54,
+     "fv": 43.5,
+     "cost": 47.14
+    }
+   },
+   "marks": {
+    "ARCC": 93.25842696629213,
+    "BXSL": 91.50189314261674
+   },
+   "gap": 1.7565338236753973
+  },
+  {
+   "name": "Smarsh Inc.",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2029-02",
+   "holders": {
+    "ARCC": {
+     "par": 3.7,
+     "fv": 3.6,
+     "cost": 3.7
+    },
+    "OBDC": {
+     "par": 2.03,
+     "fv": 1.93,
+     "cost": 2.02
+    }
+   },
+   "marks": {
+    "ARCC": 97.29729729729729,
+    "OBDC": 95.07389162561577
+   },
+   "gap": 2.223405671681519
+  },
+  {
+   "name": "Spaceship Purchaser",
+   "lien": "1L",
+   "spread": 3.75,
+   "maturity": "2031-10",
+   "holders": {
+    "ARCC": {
+     "par": 74.3,
+     "fv": 74.3,
+     "cost": 74.3
+    },
+    "OBDC": {
+     "par": 12.76,
+     "fv": 12.69,
+     "cost": 12.76
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 99.45141065830721
+   },
+   "gap": 0.5485893416927894
+  },
+  {
+   "name": "Tamarack Intermediate",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2029-03",
+   "holders": {
+    "ARCC": {
+     "par": 62.6,
+     "fv": 61.9,
+     "cost": 62.6
+    },
+    "OBDC": {
+     "par": 1.65,
+     "fv": 1.64,
+     "cost": 1.64
+    }
+   },
+   "marks": {
+    "ARCC": 98.88178913738018,
+    "OBDC": 99.39393939393939
+   },
+   "gap": 0.5121502565592095
+  },
+  {
+   "name": "ZenDesk",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2028-11",
+   "holders": {
+    "ARCC": {
+     "par": 39.6,
+     "fv": 38.4,
+     "cost": 39.6
+    },
+    "OBDC": {
+     "par": 116.36,
+     "fv": 114.91,
+     "cost": 115.14
+    },
+    "BXSL": {
+     "par": 1.82,
+     "fv": 1.79,
+     "cost": 1.81
+    }
+   },
+   "marks": {
+    "ARCC": 96.96969696969695,
+    "OBDC": 98.75386730835338,
+    "BXSL": 98.35164835164835
+   },
+   "gap": 1.7841703386564234
+  },
+  {
+   "name": "Petrus Buyer",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2029-10",
+   "holders": {
+    "ARCC": {
+     "par": 4.9,
+     "fv": 4.8,
+     "cost": 4.9
+    },
+    "BXSL": {
+     "par": 2.42,
+     "fv": 2.42,
+     "cost": 2.39
+    }
+   },
+   "marks": {
+    "ARCC": 97.95918367346937,
+    "BXSL": 100.0
+   },
+   "gap": 2.0408163265306314
+  },
+  {
+   "name": "Bayou Intermediate II",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2032-09",
+   "holders": {
+    "ARCC": {
+     "par": 32.7,
+     "fv": 32.3,
+     "cost": 32.6
+    },
+    "OCSL": {
+     "par": 16.77,
+     "fv": 16.62,
+     "cost": 16.6
+    }
+   },
+   "marks": {
+    "ARCC": 98.77675840978591,
+    "OCSL": 99.10554561717353
+   },
+   "gap": 0.32878720738762013
+  },
+  {
+   "name": "Color Intermediate",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2029-10",
+   "holders": {
+    "ARCC": {
+     "par": 19.6,
+     "fv": 19.6,
+     "cost": 19.6
+    },
+    "BXSL": {
+     "par": 19.61,
+     "fv": 19.41,
+     "cost": 19.39
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 98.98011218765936
+   },
+   "gap": 1.0198878123406416
+  },
+  {
+   "name": "Next Holdco",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2030-11",
+   "holders": {
+    "ARCC": {
+     "par": 6.4,
+     "fv": 6.4,
+     "cost": 6.4
+    },
+    "OCSL": {
+     "par": 27.18,
+     "fv": 26.53,
+     "cost": 26.95
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OCSL": 97.60853568800589
+   },
+   "gap": 2.3914643119941132
+  },
+  {
+   "name": "PetVet Care Centers",
+   "lien": "1L",
+   "spread": 6.0,
+   "maturity": "2030-11",
+   "holders": {
+    "ARCC": {
+     "par": 129.1,
+     "fv": 108.5,
+     "cost": 129.1
+    },
+    "OBDC": {
+     "par": 130.0,
+     "fv": 111.8,
+     "cost": 128.14
+    },
+    "OCSL": {
+     "par": 51.19,
+     "fv": 45.26,
+     "cost": 50.59
+    }
+   },
+   "marks": {
+    "ARCC": 84.04337722695585,
+    "OBDC": 86.0,
+    "OCSL": 88.41570619261574
+   },
+   "gap": 4.372328965659889
+  },
+  {
+   "name": "Premise Health Holding Corp.",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2032-11",
+   "holders": {
+    "ARCC": {
+     "par": 16.8,
+     "fv": 16.8,
+     "cost": 16.8
+    },
+    "OBDC": {
+     "par": 88.28,
+     "fv": 87.38,
+     "cost": 87.87
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 98.98051653828726
+   },
+   "gap": 1.0194834617127384
+  },
+  {
+   "name": "Signant Finance One Limited",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2031-10",
+   "holders": {
+    "ARCC": {
+     "par": 63.5,
+     "fv": 62.3,
+     "cost": 62.7
+    },
+    "BXSL": {
+     "par": 1.8,
+     "fv": 1.78,
+     "cost": 1.77
+    }
+   },
+   "marks": {
+    "ARCC": 98.11023622047243,
+    "BXSL": 98.88888888888889
+   },
+   "gap": 0.7786526684164556
+  },
+  {
+   "name": "Spruce Bidco II Inc.",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2032-01",
+   "holders": {
+    "ARCC": {
+     "par": 25.4,
+     "fv": 25.4,
+     "cost": 25.4
+    },
+    "OCSL": {
+     "par": 40.62,
+     "fv": 40.29,
+     "cost": 40.16
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OCSL": 99.18759231905466
+   },
+   "gap": 0.8124076809453413
+  },
+  {
+   "name": "Capstone Acquisition Holdings",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2029-11",
+   "holders": {
+    "ARCC": {
+     "par": 6.5,
+     "fv": 6.5,
+     "cost": 6.5
+    },
+    "BXSL": {
+     "par": 5.36,
+     "fv": 5.36,
+     "cost": 5.35
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Denali Intermediate Holdings",
+   "lien": "1L",
+   "spread": 5.5,
+   "maturity": "2032-08",
+   "holders": {
+    "ARCC": {
+     "par": 376.6,
+     "fv": 352.2,
+     "cost": 376.6
+    },
+    "OBDC": {
+     "par": 79.11,
+     "fv": 74.03,
+     "cost": 78.0
+    }
+   },
+   "marks": {
+    "ARCC": 93.52097716409983,
+    "OBDC": 93.57856149665024
+   },
+   "gap": 0.05758433255040529
+  },
+  {
+   "name": "Duraserv LLC",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2031-06",
+   "holders": {
+    "ARCC": {
+     "par": 15.1,
+     "fv": 15.0,
+     "cost": 15.1
+    },
+    "OBDC": {
+     "par": 127.63,
+     "fv": 126.04,
+     "cost": 126.71
+    }
+   },
+   "marks": {
+    "ARCC": 99.33774834437087,
+    "OBDC": 98.75421139230589
+   },
+   "gap": 0.5835369520649749
+  },
+  {
+   "name": "EMB Purchaser",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2032-03",
+   "holders": {
+    "ARCC": {
+     "par": 11.5,
+     "fv": 11.3,
+     "cost": 11.5
+    },
+    "BXSL": {
+     "par": 40.56,
+     "fv": 39.7,
+     "cost": 40.24
+    }
+   },
+   "marks": {
+    "ARCC": 98.2608695652174,
+    "BXSL": 97.87968441814596
+   },
+   "gap": 0.3811851470714487
+  },
+  {
+   "name": "Helix TS",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2030-08",
+   "holders": {
+    "ARCC": {
+     "par": 2.2,
+     "fv": 2.2,
+     "cost": 2.2
+    },
+    "BXSL": {
+     "par": 58.3,
+     "fv": 57.13,
+     "cost": 57.83
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 97.99313893653517
+   },
+   "gap": 2.006861063464825
+  },
+  {
+   "name": "IRI Group Holdings",
+   "lien": "1L",
+   "spread": 4.25,
+   "maturity": "2029-12",
+   "holders": {
+    "ARCC": {
+     "par": 139.9,
+     "fv": 139.9,
+     "cost": 139.8
+    },
+    "OBDC": {
+     "par": 42.4,
+     "fv": 42.4,
+     "cost": 42.12
+    },
+    "BXSL": {
+     "par": 197.5,
+     "fv": 197.5,
+     "cost": 195.88
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 100.0,
+    "BXSL": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Kings Buyer",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2027-10",
+   "holders": {
+    "ARCC": {
+     "par": 16.0,
+     "fv": 14.9,
+     "cost": 16.0
+    },
+    "OCSL": {
+     "par": 53.09,
+     "fv": 50.14,
+     "cost": 52.92
+    }
+   },
+   "marks": {
+    "ARCC": 93.125,
+    "OCSL": 94.44339800339047
+   },
+   "gap": 1.3183980033904703
+  },
+  {
+   "name": "Lightbeam Bidco",
+   "lien": "1L",
+   "spread": 4.8,
+   "maturity": "2030-05",
+   "holders": {
+    "ARCC": {
+     "par": 8.5,
+     "fv": 8.5,
+     "cost": 8.5
+    },
+    "OBDC": {
+     "par": 5.0,
+     "fv": 4.97,
+     "cost": 5.0
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 99.4
+   },
+   "gap": 0.5999999999999943
+  },
+  {
+   "name": "Neptune Bidco US Inc.",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2033-02",
+   "holders": {
+    "ARCC": {
+     "par": 50.0,
+     "fv": 49.7,
+     "cost": 50.0
+    },
+    "OCSL": {
+     "par": 5.33,
+     "fv": 5.31,
+     "cost": 5.3
+    }
+   },
+   "marks": {
+    "ARCC": 99.4,
+    "OCSL": 99.62476547842401
+   },
+   "gap": 0.22476547842400407
+  },
+  {
+   "name": "NextGen Security",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2033-09",
+   "holders": {
+    "ARCC": {
+     "par": 19.1,
+     "fv": 18.8,
+     "cost": 19.1
+    },
+    "OBDC": {
+     "par": 13.22,
+     "fv": 13.05,
+     "cost": 13.05
+    }
+   },
+   "marks": {
+    "ARCC": 98.42931937172774,
+    "OBDC": 98.71406959152799
+   },
+   "gap": 0.2847502198002445
+  },
+  {
+   "name": "CMG HoldCo",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2030-11",
+   "holders": {
+    "ARCC": {
+     "par": 24.4,
+     "fv": 22.7,
+     "cost": 24.4
+    },
+    "OBDC": {
+     "par": 1.61,
+     "fv": 1.51,
+     "cost": 1.59
+    }
+   },
+   "marks": {
+    "ARCC": 93.0327868852459,
+    "OBDC": 93.7888198757764
+   },
+   "gap": 0.7560329905304997
+  },
+  {
+   "name": "Essential Services Holding Cor",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2031-06",
+   "holders": {
+    "ARCC": {
+     "par": 152.9,
+     "fv": 142.2,
+     "cost": 152.8
+    },
+    "OBDC": {
+     "par": 25.43,
+     "fv": 24.41,
+     "cost": 25.14
+    },
+    "BXSL": {
+     "par": 11.82,
+     "fv": 10.79,
+     "cost": 11.74
+    }
+   },
+   "marks": {
+    "ARCC": 93.00196206671025,
+    "OBDC": 95.98898938261897,
+    "BXSL": 91.28595600676817
+   },
+   "gap": 4.703033375850794
+  },
+  {
+   "name": "AmeriLife Holdings LLC",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2029-08",
+   "holders": {
+    "ARCC": {
+     "par": 21.3,
+     "fv": 21.2,
+     "cost": 21.2
+    },
+    "OBDC": {
+     "par": 13.24,
+     "fv": 13.21,
+     "cost": 13.04
+    },
+    "BXSL": {
+     "par": 102.9,
+     "fv": 102.58,
+     "cost": 102.52
+    }
+   },
+   "marks": {
+    "ARCC": 99.53051643192488,
+    "OBDC": 99.77341389728097,
+    "BXSL": 99.68901846452867
+   },
+   "gap": 0.24289746535609424
+  },
+  {
+   "name": "Diamond Mezzanine 24 LLC",
+   "lien": "SUB",
+   "spread": 4.5,
+   "maturity": "2030-10",
+   "holders": {
+    "ARCC": {
+     "par": 5.5,
+     "fv": 5.5,
+     "cost": 5.5
+    },
+    "OBDC": {
+     "par": 24.98,
+     "fv": 24.98,
+     "cost": 24.77
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Foundation Risk Partners",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2030-10",
+   "holders": {
+    "ARCC": {
+     "par": 91.3,
+     "fv": 91.3,
+     "cost": 91.3
+    },
+    "BXSL": {
+     "par": 38.67,
+     "fv": 38.67,
+     "cost": 38.41
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Galway Borrower LLC",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2028-09",
+   "holders": {
+    "ARCC": {
+     "par": 39.9,
+     "fv": 39.5,
+     "cost": 39.9
+    },
+    "BXSL": {
+     "par": 29.22,
+     "fv": 29.13,
+     "cost": 29.1
+    }
+   },
+   "marks": {
+    "ARCC": 98.99749373433583,
+    "BXSL": 99.69199178644764
+   },
+   "gap": 0.6944980521118111
+  },
+  {
+   "name": "Higginbotham Insurance Agency",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2031-06",
+   "holders": {
+    "ARCC": {
+     "par": 15.4,
+     "fv": 15.2,
+     "cost": 15.3
+    },
+    "BXSL": {
+     "par": 4.89,
+     "fv": 4.89,
+     "cost": 4.88
+    }
+   },
+   "marks": {
+    "ARCC": 98.7012987012987,
+    "BXSL": 100.0
+   },
+   "gap": 1.2987012987013031
+  },
+  {
+   "name": "High Street Buyer",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2028-04",
+   "holders": {
+    "ARCC": {
+     "par": 45.2,
+     "fv": 45.2,
+     "cost": 45.2
+    },
+    "BXSL": {
+     "par": 108.03,
+     "fv": 107.98,
+     "cost": 107.44
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 99.95371656021476
+   },
+   "gap": 0.04628343978524185
+  },
+  {
+   "name": "Koala Investment Holdings",
+   "lien": "1L",
+   "spread": 4.25,
+   "maturity": "2032-08",
+   "holders": {
+    "ARCC": {
+     "par": 26.2,
+     "fv": 25.6,
+     "cost": 26.2
+    },
+    "BXSL": {
+     "par": 1.38,
+     "fv": 1.36,
+     "cost": 1.37
+    }
+   },
+   "marks": {
+    "ARCC": 97.70992366412214,
+    "BXSL": 98.55072463768117
+   },
+   "gap": 0.8408009735590269
+  },
+  {
+   "name": "Patriot Growth Insurance Servi",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2028-10",
+   "holders": {
+    "ARCC": {
+     "par": 15.4,
+     "fv": 14.9,
+     "cost": 15.3
+    },
+    "BXSL": {
+     "par": 8.71,
+     "fv": 8.44,
+     "cost": 8.66
+    }
+   },
+   "marks": {
+    "ARCC": 96.75324675324676,
+    "BXSL": 96.90011481056256
+   },
+   "gap": 0.14686805731579966
+  },
+  {
+   "name": "SG Acquisition",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2030-04",
+   "holders": {
+    "ARCC": {
+     "par": 12.9,
+     "fv": 12.9,
+     "cost": 12.9
+    },
+    "BXSL": {
+     "par": 119.74,
+     "fv": 119.74,
+     "cost": 119.07
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "THG Acquisition",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2031-10",
+   "holders": {
+    "ARCC": {
+     "par": 15.7,
+     "fv": 15.7,
+     "cost": 15.7
+    },
+    "OBDC": {
+     "par": 44.49,
+     "fv": 43.89,
+     "cost": 44.05
+    },
+    "BXSL": {
+     "par": 14.17,
+     "fv": 14.02,
+     "cost": 14.06
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 98.65138233310856,
+    "BXSL": 98.94142554693013
+   },
+   "gap": 1.3486176668914425
+  },
+  {
+   "name": "World Insurance Associates",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2030-04",
+   "holders": {
+    "ARCC": {
+     "par": 12.9,
+     "fv": 12.7,
+     "cost": 12.8
+    },
+    "BXSL": {
+     "par": 110.91,
+     "fv": 110.84,
+     "cost": 109.99
+    }
+   },
+   "marks": {
+    "ARCC": 98.44961240310077,
+    "BXSL": 99.93688576323146
+   },
+   "gap": 1.4872733601306862
+  },
+  {
+   "name": "Balrog Acquisition",
+   "lien": "2L",
+   "spread": 7.0,
+   "maturity": "2029-09",
+   "holders": {
+    "ARCC": {
+     "par": 29.5,
+     "fv": 21.0,
+     "cost": 29.5
+    },
+    "OBDC": {
+     "par": 28.0,
+     "fv": 16.87,
+     "cost": 27.84
+    }
+   },
+   "marks": {
+    "ARCC": 71.1864406779661,
+    "OBDC": 60.25
+   },
+   "gap": 10.936440677966104
+  },
+  {
+   "name": "Blazing Star Parent",
+   "lien": "1L",
+   "spread": 7.0,
+   "maturity": "2030-08",
+   "holders": {
+    "ARCC": {
+     "par": 98.2,
+     "fv": 98.2,
+     "cost": 98.2
+    },
+    "OCSL": {
+     "par": 29.69,
+     "fv": 29.09,
+     "cost": 29.11
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OCSL": 97.97911754799595
+   },
+   "gap": 2.020882452004045
+  },
+  {
+   "name": "AeriTek Global US Acquisition",
+   "lien": "1L",
+   "spread": 6.75,
+   "maturity": "2030-08",
+   "holders": {
+    "ARCC": {
+     "par": 57.7,
+     "fv": 57.7,
+     "cost": 57.7
+    },
+    "KBDC": {
+     "par": 13.0,
+     "fv": 13.0,
+     "cost": 12.84
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "KBDC": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Align Precision Group",
+   "lien": "1L",
+   "spread": 6.75,
+   "maturity": "2030-07",
+   "holders": {
+    "ARCC": {
+     "par": 16.5,
+     "fv": 16.5,
+     "cost": 16.4
+    },
+    "BXSL": {
+     "par": 11.38,
+     "fv": 10.72,
+     "cost": 11.38
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "BXSL": 94.20035149384886
+   },
+   "gap": 5.799648506151144
+  },
+  {
+   "name": "Horizon Avionics Buyer",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2032-03",
+   "holders": {
+    "ARCC": {
+     "par": 11.5,
+     "fv": 11.5,
+     "cost": 11.5
+    },
+    "OBDC": {
+     "par": 19.52,
+     "fv": 19.52,
+     "cost": 19.42
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Pave America Holding",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2032-08",
+   "holders": {
+    "ARCC": {
+     "par": 26.9,
+     "fv": 26.6,
+     "cost": 26.9
+    },
+    "BXSL": {
+     "par": 17.06,
+     "fv": 16.86,
+     "cost": 16.91
+    }
+   },
+   "marks": {
+    "ARCC": 98.88475836431228,
+    "BXSL": 98.82766705744432
+   },
+   "gap": 0.057091306867960157
+  },
+  {
+   "name": "Pike Corporation",
+   "lien": "1L",
+   "spread": 4.25,
+   "maturity": "2032-12",
+   "holders": {
+    "ARCC": {
+     "par": 69.9,
+     "fv": 69.2,
+     "cost": 69.9
+    },
+    "OCSL": {
+     "par": 20.12,
+     "fv": 20.19,
+     "cost": 20.12
+    }
+   },
+   "marks": {
+    "ARCC": 98.99856938483548,
+    "OCSL": 100.3479125248509
+   },
+   "gap": 1.3493431400154208
+  },
+  {
+   "name": "Werner Finco LP",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2031-06",
+   "holders": {
+    "ARCC": {
+     "par": 108.9,
+     "fv": 108.9,
+     "cost": 108.9
+    },
+    "OCSL": {
+     "par": 12.65,
+     "fv": 12.56,
+     "cost": 12.46
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OCSL": 99.28853754940712
+   },
+   "gap": 0.7114624505928759
+  },
+  {
+   "name": "Kid Distro Holdings",
+   "lien": "1L",
+   "spread": 5.5,
+   "maturity": "2033-08",
+   "holders": {
+    "ARCC": {
+     "par": 29.8,
+     "fv": 29.4,
+     "cost": 29.8
+    },
+    "OBDC": {
+     "par": 47.63,
+     "fv": 46.91,
+     "cost": 46.92
+    }
+   },
+   "marks": {
+    "ARCC": 98.65771812080536,
+    "OBDC": 98.48834768003358
+   },
+   "gap": 0.16937044077177177
+  },
+  {
+   "name": "Legends Hospitality Holding Co",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2031-08",
+   "holders": {
+    "ARCC": {
+     "par": 3.3,
+     "fv": 3.3,
+     "cost": 3.3
+    },
+    "OCSL": {
+     "par": 1.53,
+     "fv": 1.5,
+     "cost": 1.51
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OCSL": 98.0392156862745
+   },
+   "gap": 1.9607843137254974
+  },
+  {
+   "name": "Legends Hospitality Holding Co",
+   "lien": "1L",
+   "spread": 5.5,
+   "maturity": "2031-08",
+   "holders": {
+    "ARCC": {
+     "par": 68.3,
+     "fv": 67.6,
+     "cost": 68.2
+    },
+    "OCSL": {
+     "par": 27.35,
+     "fv": 26.76,
+     "cost": 26.99
+    }
+   },
+   "marks": {
+    "ARCC": 98.97510980966324,
+    "OCSL": 97.84277879341865
+   },
+   "gap": 1.132331016244592
+  },
+  {
+   "name": "Bamboo US BidCo LLC",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2030-09",
+   "holders": {
+    "ARCC": {
+     "par": 41.2,
+     "fv": 40.3,
+     "cost": 41.2
+    },
+    "OBDC": {
+     "par": 10.62,
+     "fv": 10.62,
+     "cost": 10.56
+    }
+   },
+   "marks": {
+    "ARCC": 97.81553398058252,
+    "OBDC": 100.0
+   },
+   "gap": 2.184466019417485
+  },
+  {
+   "name": "MP Midco Holdings",
+   "lien": "1L",
+   "spread": 6.5,
+   "maturity": "2030-03",
+   "holders": {
+    "ARCC": {
+     "par": 8.9,
+     "fv": 8.9,
+     "cost": 8.9
+    },
+    "OCSL": {
+     "par": 10.27,
+     "fv": 10.31,
+     "cost": 10.31
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OCSL": 100.38948393378774
+   },
+   "gap": 0.38948393378774426
+  },
+  {
+   "name": "Nelipak Holding Company",
+   "lien": "1L",
+   "spread": 5.5,
+   "maturity": "2031-03",
+   "holders": {
+    "ARCC": {
+     "par": 29.5,
+     "fv": 29.5,
+     "cost": 29.5
+    },
+    "OBDC": {
+     "par": 29.49,
+     "fv": 29.27,
+     "cost": 29.05
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 99.25398440149203
+   },
+   "gap": 0.7460155985079666
+  },
+  {
+   "name": "DRS Holdings III",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2028-11",
+   "holders": {
+    "ARCC": {
+     "par": 67.0,
+     "fv": 67.0,
+     "cost": 66.9
+    },
+    "KBDC": {
+     "par": 15.16,
+     "fv": 15.16,
+     "cost": 15.07
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "KBDC": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Berner Food   Beverage",
+   "lien": "1L",
+   "spread": 6.0,
+   "maturity": "2027-07",
+   "holders": {
+    "ARCC": {
+     "par": 1.4,
+     "fv": 1.4,
+     "cost": 1.4
+    },
+    "OCSL": {
+     "par": 43.74,
+     "fv": 43.09,
+     "cost": 43.68
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OCSL": 98.51394604481024
+   },
+   "gap": 1.4860539551897602
+  },
+  {
+   "name": "pH Beauty Holdings III",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2027-09",
+   "holders": {
+    "ARCC": {
+     "par": 9.9,
+     "fv": 9.9,
+     "cost": 9.9
+    },
+    "KBDC": {
+     "par": 11.33,
+     "fv": 11.33,
+     "cost": 11.21
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "KBDC": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Silk Holdings III LLC",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2032-12",
+   "holders": {
+    "ARCC": {
+     "par": 105.2,
+     "fv": 105.2,
+     "cost": 105.2
+    },
+    "OCSL": {
+     "par": 11.76,
+     "fv": 11.66,
+     "cost": 11.64
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OCSL": 99.14965986394559
+   },
+   "gap": 0.8503401360544132
+  },
+  {
+   "name": "WU Holdco",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2032-04",
+   "holders": {
+    "ARCC": {
+     "par": 10.4,
+     "fv": 10.4,
+     "cost": 10.4
+    },
+    "OBDC": {
+     "par": 92.89,
+     "fv": 92.42,
+     "cost": 92.69
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 99.49402519108624
+   },
+   "gap": 0.5059748089137628
+  },
+  {
+   "name": "Truck-Lite Co.",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2032-02",
+   "holders": {
+    "ARCC": {
+     "par": 72.3,
+     "fv": 71.6,
+     "cost": 72.3
+    },
+    "OCSL": {
+     "par": 32.84,
+     "fv": 32.53,
+     "cost": 32.41
+    }
+   },
+   "marks": {
+    "ARCC": 99.03181189488242,
+    "OCSL": 99.05602923264311
+   },
+   "gap": 0.024217337760688906
+  },
+  {
+   "name": "PerkinElmer U.S. LLC",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2029-03",
+   "holders": {
+    "ARCC": {
+     "par": 2.7,
+     "fv": 2.7,
+     "cost": 2.7
+    },
+    "OBDC": {
+     "par": 26.6,
+     "fv": 26.31,
+     "cost": 26.56
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 98.90977443609022
+   },
+   "gap": 1.090225563909783
+  },
+  {
+   "name": "Associations",
+   "lien": "1L",
+   "spread": 6.5,
+   "maturity": "2028-07",
+   "holders": {
+    "ARCC": {
+     "par": 17.8,
+     "fv": 17.8,
+     "cost": 17.8
+    },
+    "OBDC": {
+     "par": 318.81,
+     "fv": 318.81,
+     "cost": 317.48
+    }
+   },
+   "marks": {
+    "ARCC": 100.0,
+    "OBDC": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Monotype Imaging Holdings Inc.",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2031-02",
+   "holders": {
+    "OBDC": {
+     "par": 143.26,
+     "fv": 142.91,
+     "cost": 142.1
+    },
+    "OCSL": {
+     "par": 37.56,
+     "fv": 36.06,
+     "cost": 36.99
+    }
+   },
+   "marks": {
+    "OBDC": 99.75568895714086,
+    "OCSL": 96.00638977635782
+   },
+   "gap": 3.7492991807830407
+  },
+  {
+   "name": "KPSKY Acquisition",
+   "lien": "1L",
+   "spread": 5.5,
+   "maturity": "2028-10",
+   "holders": {
+    "OBDC": {
+     "par": 42.76,
+     "fv": 38.49,
+     "cost": 40.32
+    },
+    "BXSL": {
+     "par": 21.91,
+     "fv": 19.39,
+     "cost": 21.78
+    }
+   },
+   "marks": {
+    "OBDC": 90.01403180542565,
+    "BXSL": 88.49840255591054
+   },
+   "gap": 1.5156292495151007
+  },
+  {
+   "name": "DCG ACQUISITION CORP. (dba DuB",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2031-06",
+   "holders": {
+    "OBDC": {
+     "par": 79.05,
+     "fv": 77.86,
+     "cost": 78.29
+    },
+    "BXSL": {
+     "par": 39.72,
+     "fv": 38.27,
+     "cost": 39.42
+    }
+   },
+   "marks": {
+    "OBDC": 98.49462365591398,
+    "BXSL": 96.34944612286003
+   },
+   "gap": 2.1451775330539533
+  },
+  {
+   "name": "Ascend Buyer",
+   "lien": "1L",
+   "spread": 5.25,
+   "maturity": "2030-09",
+   "holders": {
+    "OBDC": {
+     "par": 74.07,
+     "fv": 73.33,
+     "cost": 73.3
+    },
+    "BXSL": {
+     "par": 23.67,
+     "fv": 23.41,
+     "cost": 23.5
+    }
+   },
+   "marks": {
+    "OBDC": 99.00094505197787,
+    "BXSL": 98.90156316011829
+   },
+   "gap": 0.09938189185957924
+  },
+  {
+   "name": "Baker Tilly Advisory Group",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2031-06",
+   "holders": {
+    "OBDC": {
+     "par": 80.97,
+     "fv": 80.97,
+     "cost": 79.94
+    },
+    "BXSL": {
+     "par": 52.73,
+     "fv": 52.73,
+     "cost": 52.21
+    }
+   },
+   "marks": {
+    "OBDC": 100.0,
+    "BXSL": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Minotaur Acquisition",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2030-06",
+   "holders": {
+    "OBDC": {
+     "par": 219.02,
+     "fv": 219.02,
+     "cost": 216.76
+    },
+    "OCSL": {
+     "par": 19.99,
+     "fv": 19.82,
+     "cost": 19.79
+    }
+   },
+   "marks": {
+    "OBDC": 100.0,
+    "OCSL": 99.1495747873937
+   },
+   "gap": 0.8504252126062966
+  },
+  {
+   "name": "Lotus US Bidco Inc. (dba INGEN",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2033-08",
+   "holders": {
+    "OBDC": {
+     "par": 44.28,
+     "fv": 44.03,
+     "cost": 44.04
+    },
+    "OCSL": {
+     "par": 6.12,
+     "fv": 6.05,
+     "cost": 6.06
+    }
+   },
+   "marks": {
+    "OBDC": 99.43541102077688,
+    "OCSL": 98.85620915032679
+   },
+   "gap": 0.5792018704500919
+  },
+  {
+   "name": "TBRS",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2031-11",
+   "holders": {
+    "OBDC": {
+     "par": 40.9,
+     "fv": 40.8,
+     "cost": 40.6
+    },
+    "OCSL": {
+     "par": 17.18,
+     "fv": 17.0,
+     "cost": 17.06
+    }
+   },
+   "marks": {
+    "OBDC": 99.75550122249388,
+    "OCSL": 98.9522700814901
+   },
+   "gap": 0.8032311410037778
+  },
+  {
+   "name": "Commander Buyer",
+   "lien": "1L",
+   "spread": 4.5,
+   "maturity": "2032-06",
+   "holders": {
+    "OBDC": {
+     "par": 55.68,
+     "fv": 55.68,
+     "cost": 55.42
+    },
+    "BXSL": {
+     "par": 31.48,
+     "fv": 31.37,
+     "cost": 31.11
+    }
+   },
+   "marks": {
+    "OBDC": 100.0,
+    "BXSL": 99.65057179161373
+   },
+   "gap": 0.3494282083862714
+  },
+  {
+   "name": "KWOL Acquisition",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2029-12",
+   "holders": {
+    "OBDC": {
+     "par": 118.13,
+     "fv": 118.13,
+     "cost": 117.02
+    },
+    "BXSL": {
+     "par": 13.79,
+     "fv": 13.75,
+     "cost": 13.63
+    }
+   },
+   "marks": {
+    "OBDC": 100.0,
+    "BXSL": 99.70993473531546
+   },
+   "gap": 0.29006526468454297
+  },
+  {
+   "name": "PPV Intermediate Holdings",
+   "lien": "1L",
+   "spread": 5.75,
+   "maturity": "2029-08",
+   "holders": {
+    "OBDC": {
+     "par": 29.1,
+     "fv": 28.34,
+     "cost": 28.73
+    },
+    "BXSL": {
+     "par": 1.94,
+     "fv": 1.9,
+     "cost": 1.93
+    }
+   },
+   "marks": {
+    "OBDC": 97.38831615120274,
+    "BXSL": 97.9381443298969
+   },
+   "gap": 0.5498281786941561
+  },
+  {
+   "name": "Unified Women's Healthcare",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2029-06",
+   "holders": {
+    "OBDC": {
+     "par": 56.88,
+     "fv": 56.88,
+     "cost": 56.44
+    },
+    "BXSL": {
+     "par": 138.23,
+     "fv": 136.8,
+     "cost": 137.56
+    }
+   },
+   "marks": {
+    "OBDC": 100.0,
+    "BXSL": 98.96549229544964
+   },
+   "gap": 1.0345077045503643
+  },
+  {
+   "name": "IG Investments Holdings",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2028-09",
+   "holders": {
+    "OBDC": {
+     "par": 111.38,
+     "fv": 111.38,
+     "cost": 110.64
+    },
+    "BXSL": {
+     "par": 45.54,
+     "fv": 45.54,
+     "cost": 45.26
+    }
+   },
+   "marks": {
+    "OBDC": 100.0,
+    "BXSL": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Acrisure",
+   "lien": "1L",
+   "spread": 3.0,
+   "maturity": "2030-11",
+   "holders": {
+    "OBDC": {
+     "par": 12.66,
+     "fv": 10.16,
+     "cost": 10.51
+    },
+    "OCSL": {
+     "par": 2.41,
+     "fv": 1.96,
+     "cost": 2.43
+    }
+   },
+   "marks": {
+    "OBDC": 80.25276461295418,
+    "OCSL": 81.32780082987551
+   },
+   "gap": 1.0750362169213332
+  },
+  {
+   "name": "Integrity Marketing Acquisitio",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2028-08",
+   "holders": {
+    "OBDC": {
+     "par": 102.87,
+     "fv": 102.87,
+     "cost": 102.16
+    },
+    "BXSL": {
+     "par": 171.97,
+     "fv": 171.74,
+     "cost": 171.44
+    },
+    "OCSL": {
+     "par": 32.96,
+     "fv": 32.93,
+     "cost": 32.85
+    }
+   },
+   "marks": {
+    "OBDC": 100.0,
+    "BXSL": 99.86625574228064,
+    "OCSL": 99.90898058252426
+   },
+   "gap": 0.13374425771935705
+  },
+  {
+   "name": "Simplicity Financial Marketing",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2031-12",
+   "holders": {
+    "OBDC": {
+     "par": 51.15,
+     "fv": 50.64,
+     "cost": 50.58
+    },
+    "BXSL": {
+     "par": 10.07,
+     "fv": 10.04,
+     "cost": 9.97
+    }
+   },
+   "marks": {
+    "OBDC": 99.00293255131966,
+    "BXSL": 99.7020854021847
+   },
+   "gap": 0.6991528508650333
+  },
+  {
+   "name": "Azurite Intermediate Holdings",
+   "lien": "1L",
+   "spread": 6.0,
+   "maturity": "2031-03",
+   "holders": {
+    "OBDC": {
+     "par": 15.74,
+     "fv": 15.54,
+     "cost": 15.54
+    },
+    "BXSL": {
+     "par": 36.75,
+     "fv": 35.26,
+     "cost": 36.36
+    }
+   },
+   "marks": {
+    "OBDC": 98.72935196950444,
+    "BXSL": 95.94557823129252
+   },
+   "gap": 2.78377373821192
+  },
+  {
+   "name": "Crewline Buyer",
+   "lien": "1L",
+   "spread": 6.75,
+   "maturity": "2030-11",
+   "holders": {
+    "OBDC": {
+     "par": 146.81,
+     "fv": 143.88,
+     "cost": 144.78
+    },
+    "BXSL": {
+     "par": 61.96,
+     "fv": 58.89,
+     "cost": 60.95
+    },
+    "OCSL": {
+     "par": 22.34,
+     "fv": 21.23,
+     "cost": 22.01
+    },
+    "TCPC": {
+     "par": 1.57,
+     "fv": 1.48,
+     "cost": 1.54
+    }
+   },
+   "marks": {
+    "OBDC": 98.00422314556229,
+    "BXSL": 95.04519044544868,
+    "OCSL": 95.0313339301701,
+    "TCPC": 94.26751592356688
+   },
+   "gap": 3.7367072219954167
+  },
+  {
+   "name": "MHE Intermediate Holdings",
+   "lien": "1L",
+   "spread": 6.0,
+   "maturity": "2027-07",
+   "holders": {
+    "OBDC": {
+     "par": 109.74,
+     "fv": 107.1,
+     "cost": 109.46
+    },
+    "BXSL": {
+     "par": 2.01,
+     "fv": 2.01,
+     "cost": 2.0
+    },
+    "OCSL": {
+     "par": 9.77,
+     "fv": 9.69,
+     "cost": 9.75
+    }
+   },
+   "marks": {
+    "OBDC": 97.59431383269546,
+    "BXSL": 100.0,
+    "OCSL": 99.18116683725691
+   },
+   "gap": 2.4056861673045375
+  },
+  {
+   "name": "Guidehouse Inc.",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2030-12",
+   "holders": {
+    "OBDC": {
+     "par": 49.08,
+     "fv": 46.38,
+     "cost": 48.32
+    },
+    "BXSL": {
+     "par": 312.01,
+     "fv": 296.41,
+     "cost": 310.64
+    }
+   },
+   "marks": {
+    "OBDC": 94.49877750611248,
+    "BXSL": 95.00016025127401
+   },
+   "gap": 0.5013827451615356
+  },
+  {
+   "name": "Lytx",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2028-02",
+   "holders": {
+    "OBDC": {
+     "par": 61.54,
+     "fv": 61.54,
+     "cost": 61.54
+    },
+    "BXSL": {
+     "par": 84.45,
+     "fv": 84.45,
+     "cost": 84.21
+    }
+   },
+   "marks": {
+    "OBDC": 100.0,
+    "BXSL": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Pluralsight",
+   "lien": "1L",
+   "spread": 3.0,
+   "maturity": "2029-08",
+   "holders": {
+    "OBDC": {
+     "par": 23.31,
+     "fv": 19.06,
+     "cost": 22.66
+    },
+    "TCPC": {
+     "par": 8.93,
+     "fv": 7.02,
+     "cost": 8.75
+    }
+   },
+   "marks": {
+    "OBDC": 81.76748176748177,
+    "TCPC": 78.61142217245241
+   },
+   "gap": 3.1560595950293617
+  },
+  {
+   "name": "Pluralsight",
+   "lien": "1L",
+   "spread": 7.5,
+   "maturity": "2029-08",
+   "holders": {
+    "OBDC": {
+     "par": 29.25,
+     "fv": 0.0,
+     "cost": 25.75
+    },
+    "OCSL": {
+     "par": 19.75,
+     "fv": 0.0,
+     "cost": 17.26
+    },
+    "TCPC": {
+     "par": 11.0,
+     "fv": 0.0,
+     "cost": 9.67
+    }
+   },
+   "marks": {
+    "OBDC": 0.0,
+    "OCSL": 0.0,
+    "TCPC": 0.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Griffon Bidco",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2031-07",
+   "holders": {
+    "BXSL": {
+     "par": 22.23,
+     "fv": 22.16,
+     "cost": 22.0
+    },
+    "TCPC": {
+     "par": 7.22,
+     "fv": 7.29,
+     "cost": 7.16
+    }
+   },
+   "marks": {
+    "BXSL": 99.685110211426,
+    "TCPC": 100.96952908587258
+   },
+   "gap": 1.2844188744465868
+  },
+  {
+   "name": "Bluefin Holding",
+   "lien": "1L",
+   "spread": 4.25,
+   "maturity": "2029-09",
+   "holders": {
+    "BXSL": {
+     "par": 27.29,
+     "fv": 27.29,
+     "cost": 26.94
+    },
+    "TCPC": {
+     "par": 1.94,
+     "fv": 1.94,
+     "cost": 1.88
+    }
+   },
+   "marks": {
+    "BXSL": 100.0,
+    "TCPC": 100.0
+   },
+   "gap": 0.0
+  },
+  {
+   "name": "Everbridge Holdings",
+   "lien": "1L",
+   "spread": 5.0,
+   "maturity": "2031-07",
+   "holders": {
+    "BXSL": {
+     "par": 23.97,
+     "fv": 23.97,
+     "cost": 23.89
+    },
+    "OCSL": {
+     "par": 21.59,
+     "fv": 21.33,
+     "cost": 21.52
+    }
+   },
+   "marks": {
+    "BXSL": 100.0,
+    "OCSL": 98.79573876794811
+   },
+   "gap": 1.2042612320518913
+  },
+  {
+   "name": "M2S Group Intermediate Holding",
+   "lien": "1L",
+   "spread": 4.75,
+   "maturity": "2031-08",
+   "holders": {
+    "OCSL": {
+     "par": 13.31,
+     "fv": 13.37,
+     "cost": 13.12
+    },
+    "KBDC": {
+     "par": 35.86,
+     "fv": 35.5,
+     "cost": 33.92
+    }
+   },
+   "marks": {
+    "OCSL": 100.45078888054093,
+    "KBDC": 98.99609592861127
+   },
+   "gap": 1.4546929519296583
+  }
+ ]
+}
