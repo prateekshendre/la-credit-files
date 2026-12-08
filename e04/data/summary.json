@@ -1,0 +1,1247 @@
+{
+ "universe": {
+  "lenders": [
+   "ARCC",
+   "OCSL",
+   "TCPC",
+   "OBDC",
+   "KBDC"
+  ],
+  "windows": [
+   "2024-12-31 to 2025-09-30",
+   "2025-12-31 to 2026-09-30"
+  ],
+  "positions": 1540,
+  "bad": 81,
+  "nonaccrual": 40,
+  "markdown10": 41,
+  "exited": 329,
+  "restructured": 6,
+  "by_window": {
+   "2025": {
+    "positions": 737,
+    "bad": 33,
+    "nonaccrual": 24
+   },
+   "2026": {
+    "positions": 803,
+    "bad": 48,
+    "nonaccrual": 16
+   }
+  }
+ },
+ "buckets": [
+  {
+   "label": "99 and up",
+   "lo": 99,
+   "hi": 1000000000.0,
+   "n": 1077,
+   "bad": 14,
+   "rate": 0.012999071494893221
+  },
+  {
+   "label": "98 to 99",
+   "lo": 98,
+   "hi": 99,
+   "n": 181,
+   "bad": 6,
+   "rate": 0.03314917127071823
+  },
+  {
+   "label": "97 to 98",
+   "lo": 97,
+   "hi": 98,
+   "n": 74,
+   "bad": 6,
+   "rate": 0.08108108108108109
+  },
+  {
+   "label": "95 to 97",
+   "lo": 95,
+   "hi": 97,
+   "n": 58,
+   "bad": 12,
+   "rate": 0.20689655172413793
+  },
+  {
+   "label": "90 to 95",
+   "lo": 90,
+   "hi": 95,
+   "n": 75,
+   "bad": 11,
+   "rate": 0.14666666666666667
+  },
+  {
+   "label": "Below 90",
+   "lo": 0,
+   "hi": 90,
+   "n": 75,
+   "bad": 32,
+   "rate": 0.4266666666666667
+  }
+ ],
+ "ge98": {
+  "n": 1258,
+  "bad": 20,
+  "rate": 0.01589825119236884
+ },
+ "lt98": {
+  "n": 282,
+  "bad": 61,
+  "rate": 0.21631205673758866
+ },
+ "b95_98": {
+  "n": 132,
+  "bad": 18,
+  "rate": 0.13636363636363635
+ },
+ "b90_95": {
+  "n": 75,
+  "bad": 11,
+  "rate": 0.14666666666666667
+ },
+ "pik": {
+  "n": 242,
+  "bad": 33,
+  "rate": 0.13636363636363635
+ },
+ "cash": {
+  "n": 1298,
+  "bad": 48,
+  "rate": 0.03697996918335902
+ },
+ "pik_grid": {
+  "ge98_cash": {
+   "n": 1117,
+   "bad": 12,
+   "rate": 0.010743061772605193
+  },
+  "ge98_pik": {
+   "n": 141,
+   "bad": 8,
+   "rate": 0.05673758865248227
+  },
+  "lt98_cash": {
+   "n": 181,
+   "bad": 36,
+   "rate": 0.19889502762430938
+  },
+  "lt98_pik": {
+   "n": 101,
+   "bad": 25,
+   "rate": 0.24752475247524752
+  }
+ },
+ "belowcost": {
+  "n": 169,
+  "bad": 45,
+  "rate": 0.26627218934911245
+ },
+ "abovecost": {
+  "n": 1371,
+  "bad": 36,
+  "rate": 0.0262582056892779
+ },
+ "equity_half": {
+  "n": 37,
+  "bad": 11,
+  "rate": 0.2972972972972973
+ },
+ "disagree2": {
+  "n": 30,
+  "bad": 2,
+  "rate": 0.06666666666666667
+ },
+ "score": [
+  {
+   "tells": 0,
+   "n": 1108,
+   "bad": 12,
+   "rate": 0.010830324909747292
+  },
+  {
+   "tells": 1,
+   "n": 236,
+   "bad": 18,
+   "rate": 0.07627118644067797
+  },
+  {
+   "tells": 2,
+   "n": 131,
+   "bad": 32,
+   "rate": 0.24427480916030533
+  },
+  {
+   "tells": 3,
+   "n": 65,
+   "bad": 19,
+   "rate": 0.2923076923076923
+  }
+ ],
+ "by_window": {
+  "2025": {
+   "lt98": {
+    "n": 136,
+    "bad": 24,
+    "rate": 0.17647058823529413
+   },
+   "ge98": {
+    "n": 601,
+    "bad": 9,
+    "rate": 0.014975041597337771
+   },
+   "pik": {
+    "n": 126,
+    "bad": 16,
+    "rate": 0.12698412698412698
+   },
+   "cash": {
+    "n": 611,
+    "bad": 17,
+    "rate": 0.027823240589198037
+   },
+   "belowcost": {
+    "n": 81,
+    "bad": 17,
+    "rate": 0.20987654320987653
+   },
+   "abovecost": {
+    "n": 656,
+    "bad": 16,
+    "rate": 0.024390243902439025
+   },
+   "score": [
+    {
+     "n": 517,
+     "bad": 2,
+     "rate": 0.0038684719535783366
+    },
+    {
+     "n": 128,
+     "bad": 10,
+     "rate": 0.078125
+    },
+    {
+     "n": 61,
+     "bad": 16,
+     "rate": 0.26229508196721313
+    },
+    {
+     "n": 31,
+     "bad": 5,
+     "rate": 0.16129032258064516
+    }
+   ]
+  },
+  "2026": {
+   "lt98": {
+    "n": 146,
+    "bad": 37,
+    "rate": 0.2534246575342466
+   },
+   "ge98": {
+    "n": 657,
+    "bad": 11,
+    "rate": 0.0167427701674277
+   },
+   "pik": {
+    "n": 116,
+    "bad": 17,
+    "rate": 0.14655172413793102
+   },
+   "cash": {
+    "n": 687,
+    "bad": 31,
+    "rate": 0.04512372634643377
+   },
+   "belowcost": {
+    "n": 88,
+    "bad": 28,
+    "rate": 0.3181818181818182
+   },
+   "abovecost": {
+    "n": 715,
+    "bad": 20,
+    "rate": 0.027972027972027972
+   },
+   "score": [
+    {
+     "n": 591,
+     "bad": 10,
+     "rate": 0.01692047377326565
+    },
+    {
+     "n": 108,
+     "bad": 8,
+     "rate": 0.07407407407407407
+    },
+    {
+     "n": 70,
+     "bad": 16,
+     "rate": 0.22857142857142856
+    },
+    {
+     "n": 34,
+     "bad": 14,
+     "rate": 0.4117647058823529
+    }
+   ]
+  }
+ },
+ "lead": {
+  "bad": 81,
+  "bad_ge95": 38,
+  "bad_ge90": 49,
+  "bad_ge98": 20,
+  "na": 40,
+  "na_ge95": 16,
+  "na_median_mark0": 89.00053472158072,
+  "bad_any_tell": 69,
+  "good_any_tell": 363,
+  "good": 1459,
+  "bad_no_tell": [
+   {
+    "window": "2025",
+    "bdc": "OBDC",
+    "borrower": "Norvax, LLC (dba GoHealth)",
+    "mark0": 100.0,
+    "mark1": 22.07214365167647,
+    "status": "nonaccrual"
+   },
+   {
+    "window": "2025",
+    "bdc": "OCSL",
+    "borrower": "Spanx, LLC",
+    "mark0": 99.86119593581701,
+    "mark1": 88.7890457851947,
+    "status": "markdown10"
+   },
+   {
+    "window": "2026",
+    "bdc": "ARCC",
+    "borrower": "ATI Restoration, LLC",
+    "mark0": 100.0,
+    "mark1": 84.9240780911063,
+    "status": "markdown10"
+   },
+   {
+    "window": "2026",
+    "bdc": "ARCC",
+    "borrower": "Flinn Scientific, Inc. and WCI-Quantum Holdings, Inc.",
+    "mark0": 98.91774891774891,
+    "mark1": 77.91970802919708,
+    "status": "nonaccrual"
+   },
+   {
+    "window": "2026",
+    "bdc": "ARCC",
+    "borrower": "NAS, LLC and Nationwide Marketing Group, LLC",
+    "mark0": 100.0,
+    "mark1": 83.46456692913387,
+    "status": "nonaccrual"
+   },
+   {
+    "window": "2026",
+    "bdc": "ARCC",
+    "borrower": "UserZoom Technologies, Inc.",
+    "mark0": 98.27586206896552,
+    "mark1": 82.89473684210527,
+    "status": "markdown10"
+   },
+   {
+    "window": "2026",
+    "bdc": "TCPC",
+    "borrower": "Xactly Corporation",
+    "mark0": 100.0,
+    "mark1": 89.89998377586073,
+    "status": "markdown10"
+   },
+   {
+    "window": "2026",
+    "bdc": "TCPC",
+    "borrower": "e-Discovery Acquireco, LLC (Reveal)",
+    "mark0": 100.93236600078217,
+    "mark1": 87.6831260978244,
+    "status": "markdown10"
+   },
+   {
+    "window": "2026",
+    "bdc": "TCPC",
+    "borrower": "Applause App Quality, Inc.",
+    "mark0": 99.46078099154222,
+    "mark1": 87.14855300408932,
+    "status": "markdown10"
+   },
+   {
+    "window": "2026",
+    "bdc": "KBDC",
+    "borrower": "Speedstar Holding LLC",
+    "mark0": 98.50701702000597,
+    "mark1": 83.98255376748382,
+    "status": "markdown10"
+   },
+   {
+    "window": "2026",
+    "bdc": "KBDC",
+    "borrower": "Alcami Corporation",
+    "mark0": 100.0,
+    "mark1": 64.0383145091225,
+    "status": "markdown10"
+   },
+   {
+    "window": "2026",
+    "bdc": "OCSL",
+    "borrower": "Kaseya Inc.",
+    "mark0": 98.12560856864654,
+    "mark1": 56.572541382667964,
+    "status": "markdown10"
+   }
+  ]
+ },
+ "bad_paths": [
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "e-Discovery Acquireco, LLC (Reveal)",
+   "mark0": 100.93236600078217,
+   "mark1": 87.6831260978244,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Absolute Dental Group LLC and Absolute Dental Equity, LLC",
+   "mark0": 100.0,
+   "mark1": 89.98482549317148,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Kellermeyer Bergensons Services, LLC and KBS TopCo, LLC",
+   "mark0": 100.0,
+   "mark1": 81.83333333333331,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Production Resource Group, L.L.C. and PRG III, LLC",
+   "mark0": 100.0,
+   "mark1": 66.96944673823286,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2025",
+   "borrower": "Norvax, LLC (dba GoHealth)",
+   "mark0": 100.0,
+   "mark1": 22.07214365167647,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2025",
+   "borrower": "Kellermeyer Bergensons Services, LLC",
+   "mark0": 100.0,
+   "mark1": 85.15936331902013,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2025",
+   "borrower": "SIO2 Medical Products, Inc.",
+   "mark0": 100.0,
+   "mark1": 34.70978834410386,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "ATI Restoration, LLC",
+   "mark0": 100.0,
+   "mark1": 84.9240780911063,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "NAS, LLC and Nationwide Marketing Group, LLC",
+   "mark0": 100.0,
+   "mark1": 83.46456692913387,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "Xactly Corporation",
+   "mark0": 100.0,
+   "mark1": 89.89998377586073,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "KBDC",
+   "window": "2026",
+   "borrower": "Alcami Corporation",
+   "mark0": 100.0,
+   "mark1": 64.0383145091225,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "VPROP Operating, LLC and V SandCo, LLC",
+   "mark0": 99.99999999999999,
+   "mark1": 86.5702479338843,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2025",
+   "borrower": "Spanx, LLC",
+   "mark0": 99.86119593581701,
+   "mark1": 88.7890457851947,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "Applause App Quality, Inc.",
+   "mark0": 99.46078099154222,
+   "mark1": 87.14855300408932,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "Flinn Scientific, Inc. and WCI-Quantum Holdings, Inc.",
+   "mark0": 98.91774891774891,
+   "mark1": 77.91970802919708,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "KBDC",
+   "window": "2026",
+   "borrower": "Speedstar Holding LLC",
+   "mark0": 98.50701702000597,
+   "mark1": 83.98255376748382,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "UserZoom Technologies, Inc.",
+   "mark0": 98.27586206896552,
+   "mark1": 82.89473684210527,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2026",
+   "borrower": "Kaseya Inc.",
+   "mark0": 98.12560856864654,
+   "mark1": 56.572541382667964,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Eagle Football Holdings BidCo Limited and Eagle Football Holdings Limited",
+   "mark0": 98.07692307692307,
+   "mark1": 57.733537519142416,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "Terraboost Media Operating Company, LLC",
+   "mark0": 98.00000329369126,
+   "mark1": 60.399999585625054,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2025",
+   "borrower": "Ideal Image Development, LLC",
+   "mark0": 97.80234241347544,
+   "mark1": 18.135593220338986,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "KBDC",
+   "window": "2025",
+   "borrower": "BEL USA, LLC",
+   "mark0": 97.74718397997498,
+   "mark1": 70.51649928263988,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "KBDC",
+   "window": "2026",
+   "borrower": "Diverzify Intermediate LLC",
+   "mark0": 97.50502344273275,
+   "mark1": 83.21283724210898,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2025",
+   "borrower": "Idera, Inc.",
+   "mark0": 97.37503288813458,
+   "mark1": 81.00001767899725,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "GS SEER Group Borrower LLC and GS SEER Group Holdings LLC",
+   "mark0": 97.21115537848605,
+   "mark1": 85.22727272727272,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "KBDC",
+   "window": "2026",
+   "borrower": "4 Over International, LLC",
+   "mark0": 97.0008523332623,
+   "mark1": 74.49877623288027,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "SWK BUYER, Inc. (dba Stonewall Kitchen)",
+   "mark0": 96.97802197802197,
+   "mark1": 85.03532434168271,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2025",
+   "borrower": "Mosaic Companies, LLC",
+   "mark0": 96.95997464995148,
+   "mark1": 10.79880392994447,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2025",
+   "borrower": "LABL, Inc.",
+   "mark0": 96.93798248795399,
+   "mark1": 82.40286537413377,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "GI Ranger Intermediate, LLC (dba Rectangle Health)",
+   "mark0": 96.78766463218761,
+   "mark1": 76.0956326732297,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "KBDC",
+   "window": "2026",
+   "borrower": "ECS Opco 1, LLC (Spectrum Vascular)",
+   "mark0": 96.7411704487289,
+   "mark1": 85.50490986369633,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Bamboo Purchaser, Inc.",
+   "mark0": 96.40718562874251,
+   "mark1": 79.0528233151184,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "Inovalon Holdings, Inc.",
+   "mark0": 96.2462268418089,
+   "mark1": 83.9990216108889,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Teasdale Foods, Inc. and Familia Group Holdings Inc.",
+   "mark0": 96.04743083003953,
+   "mark1": 79.00912646675359,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "BVI Medical, Inc. and BVI Group Limited",
+   "mark0": 95.96662030598054,
+   "mark1": 81.9650937297996,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "Mario Midco Holdings, Inc. (dba Len the Plumber)",
+   "mark0": 95.94387024550258,
+   "mark1": 84.34517089192241,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Amerivet Partners Management, Inc. and AVE Holdings LP",
+   "mark0": 95.9214501510574,
+   "mark1": 83.02139037433156,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "ICIMS, Inc.",
+   "mark0": 95.6406716566736,
+   "mark1": 84.44667666655316,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "PVHC Holding Corp.",
+   "mark0": 94.99999603005723,
+   "mark1": 25.500002763914498,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "GI Ranger Intermediate LLC",
+   "mark0": 94.81481481481481,
+   "mark1": 81.48148148148148,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "Khoros, LLC (Lithium)",
+   "mark0": 94.4999958181742,
+   "mark1": 83.49999582735254,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2026",
+   "borrower": "Barracuda Parent, LLC",
+   "mark0": 94.49766960124289,
+   "mark1": 83.00103573278095,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "Huskies Parent, Inc., GI Insurity Parent LLC and GI Insurity TopCo LP",
+   "mark0": 93.65079365079364,
+   "mark1": 83.32534738859607,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "JOBVITE, Inc. (Employ, Inc.)",
+   "mark0": 93.29704983826973,
+   "mark1": 77.16461483131606,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "OTG Concessions Management, LLC and Octa Parent Holdings, LLC",
+   "mark0": 93.18181818181816,
+   "mark1": 75.25773195876289,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2025",
+   "borrower": "Conair Holdings LLC",
+   "mark0": 91.75048912417999,
+   "mark1": 59.24151283774856,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "Cornerstone OnDemand, Inc. and Sunshine Software Holdings, Inc.",
+   "mark0": 91.00431300061612,
+   "mark1": 63.730886850152906,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "KBDC",
+   "window": "2026",
+   "borrower": "Centerline Communications, LLC",
+   "mark0": 90.76870863736636,
+   "mark1": 78.13895385923878,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "Securonix, Inc.",
+   "mark0": 90.2840909090909,
+   "mark1": 73.08680020544429,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "Cornerstone OnDemand, Inc.",
+   "mark0": 89.99981298740158,
+   "mark1": 56.499622857926525,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2026",
+   "borrower": "Win Brands Group LLC",
+   "mark0": 89.72602739726027,
+   "mark1": 77.00810611643331,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2025",
+   "borrower": "Porcelain Acquisition Corporation (Paramount)",
+   "mark0": 89.09999882569768,
+   "mark1": 72.79999906417784,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "KBDC",
+   "window": "2026",
+   "borrower": "American Soccer Company, Incorporated (SCORE)",
+   "mark0": 89.00057351565093,
+   "mark1": 103.31732867743345,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2025",
+   "borrower": "Notorious Topco, LLC (dba Beauty Industry Group)",
+   "mark0": 89.00049592751053,
+   "mark1": 59.49963435200708,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "Loparex Midco B.V.",
+   "mark0": 88.77585056704469,
+   "mark1": 3.955418417832633,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2026",
+   "borrower": "Harbor Purchaser Inc.",
+   "mark0": 88.51432963654332,
+   "mark1": 68.12749003984064,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2025",
+   "borrower": "BAART Programs, Inc.",
+   "mark0": 87.83736064167884,
+   "mark1": 47.54040404040405,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "Balrog Acquisition, Inc., Balrog Topco, Inc. and Balrog Parent, L.P.",
+   "mark0": 87.71929824561403,
+   "mark1": 70.31802120141343,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2026",
+   "borrower": "Renaissance Holding Corp.",
+   "mark0": 87.61722361643112,
+   "mark1": 76.63969538315088,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OCSL",
+   "window": "2026",
+   "borrower": "BioXcel Therapeutics, Inc.",
+   "mark0": 87.43704266844057,
+   "mark1": 87.47150622479397,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "Madison Logic Holdings, Inc.",
+   "mark0": 86.90000043126562,
+   "mark1": 75.89999929819668,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2025",
+   "borrower": "Alpine Acquisition Corp II (48Forty)",
+   "mark0": 86.7825878503392,
+   "mark1": 47.31661911489389,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "KBDC",
+   "window": "2025",
+   "borrower": "Siegel Egg Co., LLC",
+   "mark0": 86.0011574074074,
+   "mark1": 61.29687499999999,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2025",
+   "borrower": "BW Holding, Inc. (Brook & Whittle)",
+   "mark0": 85.69999773799356,
+   "mark1": 38.99999933583532,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2025",
+   "borrower": "Thras.io, LLC Second Out",
+   "mark0": 85.19999896010687,
+   "mark1": 75.2229002017532,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Florida Food Products, LLC",
+   "mark0": 85.12396694214877,
+   "mark1": 66.11570247933885,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2026",
+   "borrower": "SellerX Germany GMBH & Co. KG (Germany)",
+   "mark0": 83.43236243038493,
+   "mark1": 80.03800540328093,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "Avalign Holdings, Inc. and Avalign Technologies, Inc.",
+   "mark0": 83.05882352941178,
+   "mark1": 53.153153153153156,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "Amerivet Partners Management, Inc. and AVE Holdings LP",
+   "mark0": 82.94871794871794,
+   "mark1": 58.95691609977324,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "KBHS Acquisition, LLC (d/b/a Alita Care, LLC)",
+   "mark0": 82.85714285714288,
+   "mark1": 76.19047619047619,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "Convey Health Solutions, Inc.",
+   "mark0": 80.95238095238096,
+   "mark1": 9.523809523809524,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "Barracuda Parent, LLC",
+   "mark0": 80.72155995894845,
+   "mark1": 69.79871111464715,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2025",
+   "borrower": "Peraton Corp.",
+   "mark0": 80.59870585415804,
+   "mark1": 59.131025118805155,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "Balrog Acquisition, Inc. (dba Bakemark)",
+   "mark0": 80.5,
+   "mark1": 60.25,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2025",
+   "borrower": "National Dentex Labs LLC (fka Barracuda Dental LLC)",
+   "mark0": 79.30914651098138,
+   "mark1": 39.91179713340683,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2026",
+   "borrower": "Aventine Intermediate LLC & Aventine Holdings II LLC",
+   "mark0": 78.61952861952862,
+   "mark1": 71.91011235955057,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2026",
+   "borrower": "The Shade Store, LLC",
+   "mark0": 77.99946318332289,
+   "mark1": 66.99929316868322,
+   "status": "markdown10"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Pathway Vet Alliance LLC and Jedi Group Holdings LLC",
+   "mark0": 77.06422018348624,
+   "mark1": 65.06172839506173,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "ARCC",
+   "window": "2025",
+   "borrower": "Continental Acquisition Holdings, Inc.",
+   "mark0": 76.95852534562212,
+   "mark1": 56.03448275862069,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "OBDC",
+   "window": "2025",
+   "borrower": "EOS Finco S.A.R.L",
+   "mark0": 63.47999443645974,
+   "mark1": 25.078742190323748,
+   "status": "nonaccrual"
+  },
+  {
+   "bdc": "TCPC",
+   "window": "2025",
+   "borrower": "Fishbowl INC.",
+   "mark0": 63.200001482607995,
+   "mark1": 47.200000420006496,
+   "status": "nonaccrual"
+  }
+ ],
+ "gray": {
+  "2024-12-31": {
+   "ARCC": {
+    "positions": 414,
+    "par": 18319.7,
+    "lt98_par": 3525.1,
+    "lt98_n": 70,
+    "lt98_share": 0.19242127327412564,
+    "pik_share": 0.20583306495193698,
+    "two_plus_n": 59,
+    "two_plus_par": 3183.7
+   },
+   "OCSL": {
+    "positions": 97,
+    "par": 2349.5,
+    "lt98_par": 634.1,
+    "lt98_n": 28,
+    "lt98_share": 0.2698884676086168,
+    "pik_share": 0.18846735323811678,
+    "two_plus_n": 14,
+    "two_plus_par": 309.5
+   },
+   "TCPC": {
+    "positions": 118,
+    "par": 1555.7,
+    "lt98_par": 381.7,
+    "lt98_n": 28,
+    "lt98_share": 0.24536292240959823,
+    "pik_share": 0.2345101934565318,
+    "two_plus_n": 15,
+    "two_plus_par": 190.7
+   },
+   "OBDC": {
+    "positions": 176,
+    "par": 10806.5,
+    "lt98_par": 1969.8,
+    "lt98_n": 32,
+    "lt98_share": 0.18227649345363914,
+    "pik_share": 0.21642818898544222,
+    "two_plus_n": 20,
+    "two_plus_par": 1550.3
+   },
+   "KBDC": {
+    "positions": 105,
+    "par": 1885.9,
+    "lt98_par": 128.6,
+    "lt98_n": 7,
+    "lt98_share": 0.06818948256992814,
+    "pik_share": 0.07606514749174946,
+    "two_plus_n": 3,
+    "two_plus_par": 58.6
+   },
+   "ALL": {
+    "positions": 910,
+    "par": 34917.3,
+    "lt98_par": 6639.3,
+    "lt98_n": 165,
+    "lt98_share": 0.19014289649844474,
+    "pik_share": 0.20221237543516501,
+    "two_plus_n": 111,
+    "two_plus_par": 5292.8
+   }
+  },
+  "2025-12-31": {
+   "ARCC": {
+    "positions": 459,
+    "par": 20696.3,
+    "lt98_par": 3699.6,
+    "lt98_n": 67,
+    "lt98_share": 0.17875658934205632,
+    "pik_share": 0.19747974275595154,
+    "two_plus_n": 55,
+    "two_plus_par": 3105.2
+   },
+   "OCSL": {
+    "positions": 125,
+    "par": 2382.0,
+    "lt98_par": 776.3,
+    "lt98_n": 38,
+    "lt98_share": 0.3258949093640179,
+    "pik_share": 0.12142690116418928,
+    "two_plus_n": 26,
+    "two_plus_par": 497.9
+   },
+   "TCPC": {
+    "positions": 101,
+    "par": 1372.5,
+    "lt98_par": 338.9,
+    "lt98_n": 24,
+    "lt98_share": 0.2469296481787765,
+    "pik_share": 0.2436876003250254,
+    "two_plus_n": 15,
+    "two_plus_par": 233.2
+   },
+   "OBDC": {
+    "positions": 179,
+    "par": 12766.3,
+    "lt98_par": 1593.3,
+    "lt98_n": 29,
+    "lt98_share": 0.12480875381904877,
+    "pik_share": 0.13687782521877184,
+    "two_plus_n": 20,
+    "two_plus_par": 1262.5
+   },
+   "KBDC": {
+    "positions": 101,
+    "par": 2085.3,
+    "lt98_par": 243.3,
+    "lt98_n": 14,
+    "lt98_share": 0.11668070948439282,
+    "pik_share": 0.06887774308501124,
+    "two_plus_n": 7,
+    "two_plus_par": 109.8
+   },
+   "ALL": {
+    "positions": 965,
+    "par": 39302.3,
+    "lt98_par": 6651.4,
+    "lt98_n": 172,
+    "lt98_share": 0.16923784979798376,
+    "pik_share": 0.16797587270613,
+    "two_plus_n": 123,
+    "two_plus_par": 5208.5
+   }
+  },
+  "2026-09-30": {
+   "ARCC": {
+    "positions": 464,
+    "par": 19810.9,
+    "lt98_par": 6486.8,
+    "lt98_n": 103,
+    "lt98_share": 0.3274359064959189,
+    "pik_share": 0.214397124815127,
+    "two_plus_n": 77,
+    "two_plus_par": 5235.1
+   },
+   "OCSL": {
+    "positions": 127,
+    "par": 2231.9,
+    "lt98_par": 816.4,
+    "lt98_n": 41,
+    "lt98_share": 0.36580709391706734,
+    "pik_share": 0.11367929516050117,
+    "two_plus_n": 22,
+    "two_plus_par": 458.7
+   },
+   "TCPC": {
+    "positions": 65,
+    "par": 396.7,
+    "lt98_par": 207.4,
+    "lt98_n": 28,
+    "lt98_share": 0.5226696674871775,
+    "pik_share": 0.260115029929326,
+    "two_plus_n": 25,
+    "two_plus_par": 200.1
+   },
+   "OBDC": {
+    "positions": 187,
+    "par": 11776.3,
+    "lt98_par": 2364.8,
+    "lt98_n": 45,
+    "lt98_share": 0.20081058013594644,
+    "pik_share": 0.11933146499774928,
+    "two_plus_n": 32,
+    "two_plus_par": 1610.6
+   },
+   "KBDC": {
+    "positions": 92,
+    "par": 2093.2,
+    "lt98_par": 272.7,
+    "lt98_n": 14,
+    "lt98_share": 0.1302944920229597,
+    "pik_share": 0.0835959953048159,
+    "two_plus_n": 11,
+    "two_plus_par": 173.6
+   },
+   "ALL": {
+    "positions": 935,
+    "par": 36309.0,
+    "lt98_par": 10148.1,
+    "lt98_n": 231,
+    "lt98_share": 0.279493483466888,
+    "pik_share": 0.17033179229901857,
+    "two_plus_n": 167,
+    "two_plus_par": 7678.0
+   }
+  }
+ },
+ "tcpc_split": {
+  "sold_n": 35,
+  "sold_mark_dec25": 99.22648967789581,
+  "sold_mark_sep26": 99.00966040867166,
+  "kept_n": 16,
+  "kept_mark_dec25": 87.70000766188062,
+  "kept_mark_sep26": 81.04999998768943
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "_note": "R pages are the SEC's rendered XBRL tables for each filing's schedule of investments. Save each URL as e04/raw/<file> (SEC asks for a User-Agent with your contact details), then run src/normalize.py, src/build_table.py, src/panel.py, src/analysis.py and build.py.",
+ "filings": [
+  {
+   "bdc": "ARCC",
+   "name": "Ares Capital",
+   "form": "10-Q",
+   "period": "2026-09-30",
+   "accession": "0001628280-26-067383",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/R5.htm",
+   "file": "ARCC_soi.htm",
+   "dates_used": [
+    "2025-12-31",
+    "2026-09-30"
+   ]
+  },
+  {
+   "bdc": "ARCC",
+   "name": "Ares Capital",
+   "form": "10-Q",
+   "period": "2025-09-30",
+   "accession": "0001287750-25-000046",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1287750/000128775025000046/R5.htm",
+   "file": "ARCC25_soi.htm",
+   "dates_used": [
+    "2024-12-31",
+    "2025-09-30"
+   ]
+  },
+  {
+   "bdc": "OBDC",
+   "name": "Blue Owl Capital Corp",
+   "form": "10-Q",
+   "period": "2026-09-30",
+   "accession": "0001655888-26-000069",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1655888/000165588826000069/R8.htm",
+   "file": "OBDC_soi.htm",
+   "dates_used": [
+    "2025-12-31",
+    "2026-09-30"
+   ]
+  },
+  {
+   "bdc": "OBDC",
+   "name": "Blue Owl Capital Corp",
+   "form": "10-Q",
+   "period": "2025-09-30",
+   "accession": "0001655888-25-000024",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1655888/000165588825000024/R5.htm",
+   "file": "OBDC25_soi.htm",
+   "dates_used": [
+    "2024-12-31",
+    "2025-09-30"
+   ]
+  },
+  {
+   "bdc": "TCPC",
+   "name": "BlackRock TCP Capital",
+   "form": "10-Q",
+   "period": "2026-09-30",
+   "accession": "0001193125-26-448640",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1370755/000119312526448640/R7.htm",
+   "file": "TCPC_soi.htm",
+   "dates_used": [
+    "2025-12-31",
+    "2026-09-30"
+   ]
+  },
+  {
+   "bdc": "TCPC",
+   "name": "BlackRock TCP Capital",
+   "form": "10-Q",
+   "period": "2025-09-30",
+   "accession": "0001193125-25-268125",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1370755/000119312525268125/R9.htm",
+   "file": "TCPC25_soi.htm",
+   "dates_used": [
+    "2024-12-31",
+    "2025-09-30"
+   ]
+  },
+  {
+   "bdc": "KBDC",
+   "name": "Kayne Anderson BDC",
+   "form": "10-Q",
+   "period": "2026-09-30",
+   "accession": "0001193125-26-449830",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1747172/000119312526449830/R7.htm",
+   "file": "KBDC_soi.htm",
+   "dates_used": [
+    "2025-12-31",
+    "2026-09-30"
+   ]
+  },
+  {
+   "bdc": "KBDC",
+   "name": "Kayne Anderson BDC",
+   "form": "10-Q",
+   "period": "2025-09-30",
+   "accession": "0001213900-25-108212",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1747172/000121390025108212/R7.htm",
+   "file": "KBDC25_soi.htm",
+   "dates_used": [
+    "2024-12-31",
+    "2025-09-30"
+   ]
+  },
+  {
+   "bdc": "OCSL",
+   "name": "Oaktree Specialty Lending",
+   "form": "10-K",
+   "period": "2026-09-30",
+   "accession": "0001414932-26-000023",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1414932/000141493226000023/R9.htm",
+   "file": "OCSL_soi.htm",
+   "dates_used": [
+    "2026-09-30"
+   ]
+  },
+  {
+   "bdc": "OCSL",
+   "name": "Oaktree Specialty Lending",
+   "form": "10-Q",
+   "period": "2025-12-31",
+   "accession": "0001414932-26-000005",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1414932/000141493226000005/R7.htm",
+   "file": "OCSL_DEC25_soi.htm",
+   "dates_used": [
+    "2025-12-31"
+   ]
+  },
+  {
+   "bdc": "OCSL",
+   "name": "Oaktree Specialty Lending",
+   "form": "10-K",
+   "period": "2025-09-30",
+   "accession": "0001414932-25-000022",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1414932/000141493225000022/R8.htm",
+   "file": "OCSL25K_soi.htm",
+   "dates_used": [
+    "2025-09-30"
+   ]
+  },
+  {
+   "bdc": "OCSL",
+   "name": "Oaktree Specialty Lending",
+   "form": "10-Q",
+   "period": "2024-12-31",
+   "accession": "0001414932-25-000004",
+   "r_page": "https://www.sec.gov/Archives/edgar/data/1414932/000141493225000004/R7.htm",
+   "file": "OCSL24Q_soi.htm",
+   "dates_used": [
+    "2024-12-31"
+   ]
+  }
+ ],
+ "context": [
+  {
+   "what": "TCPC continuation vehicle sale to Pantheon-managed funds at about 95% of Dec 31, 2025 gross fair value; $523M of loans to 78 companies",
+   "source": "BlackRock TCP Capital Form 8-K, Aug 6, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001370755/000119312526336845/tcpc-20260804.htm"
+  },
+  {
+   "what": "Price/NAV: TCPC 0.73x; list-wide average 0.72x (Dec 2026)",
+   "source": "BDC Investor price-to-NAV screen",
+   "url": "https://www.bdcinvestor.com/screens/price-to-nav/"
+  },
+  {
+   "what": "Software 19.6% of CDLI par at Sep 30, 2026, par-weighted price 97.0",
+   "source": "Larry Swedroe, Private Credit Q3 2026 Performance Review (Dec 3, 2026)",
+   "url": "https://larryswedroe.substack.com/p/private-credit-q3-2026-performance"
+  }
+ ]
+}

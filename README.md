@@ -12,6 +12,37 @@ By Prateek Shendre. Over four years in structured credit risk and analytics at T
 | 01 | LA runs more credit than you think | SEC Form ADV (registered adviser roster, Nov 2026) | Published Nov 17, 2026 |
 | 02 | Inside Ares Capital's loan book | ARCC Form 10-Q, Sep 30, 2026 | Published Nov 24, 2026 |
 | 03 | Same loan, different price | Schedules of investments of 6 BDCs, Sep 30, 2026 | Published Dec 1, 2026 |
+| 04 | The mark moves last | Schedules of investments of 5 BDCs, Dec 2024 to Sep 2026 | Published Dec 8, 2026 |
+
+## Episode 04 at a glance
+
+The question: which private loans go bad, and what do the filings show nine months before?
+
+- Five BDCs, three managed from LA (Ares Capital, Oaktree Specialty Lending, BlackRock TCP Capital), plus Blue Owl Capital Corp and Kayne Anderson BDC.
+- Two nine-month windows: Dec 31, 2024 to Sep 30, 2025, and Dec 31, 2025 to Sep 30, 2026. **1,540** loan positions (one lender, one borrower) that were performing at the start and still held at the end.
+- **81** went bad: **40** put on non-accrual and **41** marked down 10+ points.
+- **The mark moves last.** 38 of the 81 were marked 95 or higher nine months before; 49 of 81 were at 90 or higher.
+- **Tell 1, the 98 line.** Loans marked 98+ went bad 1.6% of the time (20 of 1,258). Below 98: 21.6% (61 of 282). Loans at 95 to 98 failed about as often as loans at 90 to 95 (14% vs 15%).
+- **Tell 2, PIK.** 13.6% of PIK payers went bad vs 3.7% of cash payers. Among loans marked 98+: 5.7% vs 1.1%.
+- **Tell 3, below cost.** Fair value 3%+ below amortized cost: 26.6% went bad vs 2.6% for the rest.
+- **Count the tells.** 0 tells: 1.1%. 1: 7.6%. 2: 24.4%. 3: 29.2%. 85% of the loans that went bad had at least one tell; 25% of the healthy ones did. Each tell held in both years.
+- **What it missed.** 12 of 81 had no tell; five were software loans marked 98 to 101 at the start of 2026.
+- **Today.** Performing loans marked below 98 across the five: $6.7B (17% of principal) at Dec 31, 2025, $10.1B (28%) at Sep 30, 2026.
+- **One idea that failed.** Lenders disagreeing on a loan's mark (Episode 03) did not predict trouble: 2 of 30.
+
+Data: `e04/data/summary.json` (every number in the carousel), `e04/data/positions.json` (each position with its start mark, tells and outcome), `e04/data/borrower_panel.json` (one row per lender, borrower and date), `e04/data/sources.json` (filings used). Build: `python3 e04/build.py`.
+
+## Method (Episode 04)
+
+- Source: the SEC's XBRL rendering (R pages) of each filing's schedule of investments, listed in `e04/data/sources.json`. Each 10-Q carries the prior Dec 31 schedule, so one filing gives both ends of a window. Oaktree's fiscal year ends Sep 30, so its Dec 31 schedules come from its first-quarter 10-Qs.
+- Unit: one lender and one borrower (names normalized by rule). Debt instruments are summed; mark = fair value / principal x 100 on lines with principal. Equity, funds and joint ventures (Ivy Hill, SDLP and similar) are excluded from the marks.
+- Tells, measured at the start of each window: mark below 98; any debt line with a PIK rate above zero (or "PIK" in its description); debt fair value at least 3% below amortized cost.
+- Went bad: any debt line on non-accrual at the end (from each filing's footnotes), or the mark down 10+ points. Positions repaid, sold or restructured into equity during the window are left out, so results describe loans that stayed. Start filter: not on non-accrual, $1M+ of principal, marked 50 or higher.
+- Charts only: one non-accrual position (Ideal Image, Blue Owl) reports no principal at the end, so its end point on slides 1 and 5 is drawn at fair value / cost. Slide 3's example (BVI Medical) is read straight from Ares Capital's Sep 30, 2026 10-Q.
+- BlackRock TCP sold two-thirds of its stake in 78 loans to a continuation vehicle in Aug 2026 (Form 8-K). Positions whose principal fell to 20% to 50% of the Dec 2025 level are treated as the slices it sold (35 matched); positions above 80% as kept whole (16).
+- Price/NAV figures are from BDC Investor (Dec 2026); software figures for the Cliffwater Direct Lending Index from Larry Swedroe's Q3 2026 review. Nothing here is investment advice.
+
+Rebuild from the filings: save the R pages listed in `e04/data/sources.json` into `e04/raw/`, then run `python3 e04/src/normalize.py && python3 e04/src/build_table.py && python3 e04/src/panel.py && python3 e04/src/analysis.py && python3 e04/build.py`.
 
 ## Episode 03 at a glance
 
@@ -74,4 +105,6 @@ python3 e01/build.py      # writes e01/out/*.png and LA_Credit_Files_E01.pdf
 data/e01_form_adv_la_credit.csv   raw fields per adviser, as filed
 e01/build.py                      stats, charts and carousel
 e01/out/                          slides (PNG) and the carousel PDF
+e04/src/                          parsers and the nine-month backtest
+e04/data/                         panel, positions, summary and the filing list
 ```
