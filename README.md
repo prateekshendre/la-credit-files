@@ -13,6 +13,21 @@ By Prateek Shendre. Over four years in structured credit risk and analytics at T
 | 02 | Inside Ares Capital's loan book | ARCC Form 10-Q, Sep 30, 2026 | Published Nov 24, 2026 |
 | 03 | Same loan, different price | Schedules of investments of 6 BDCs, Sep 30, 2026 | Published Dec 1, 2026 |
 | 04 | The mark moves last | Schedules of investments of 5 BDCs, Dec 2024 to Sep 2026 | Published Dec 8, 2026 |
+| 05 | The watch list | Schedules of investments of 5 BDCs, Sep 30, 2026 | Published Dec 15, 2026 |
+
+## Episode 05 at a glance
+
+The question: which loans on the books today show all three signs from Episode 04?
+
+- Same five BDCs (Ares Capital, Blue Owl Capital Corp, BlackRock TCP Capital, Oaktree Specialty Lending, Kayne Anderson BDC), Sep 30, 2026. **935** performing loan positions, **$36.3B** of debt principal.
+- **41** positions (**38** companies, **$2.5B**) show all three signs: marked below 98, some interest paid in kind, fair value 3%+ below amortized cost. The full list is in `e05/data/watchlist.json` and on slides 5 and 6.
+- 14 of the 38 companies sell software ($853M, 34% of the list). PowerSchool, Optimizely and PDI TA are flagged at two lenders each.
+- Ares Capital holds 22 of the 41 ($2.0B, 10% of its performing book), BlackRock TCP 20.7% of a much smaller book. In the back test, Ares loans with all three signs went bad 6 of 35 times, the other four lenders 13 of 30.
+- **The call:** about 12 of the 41 go bad (non-accrual or marked down 10+ points) by June 30, 2027. Graded in public when those 10-Qs are filed.
+
+Slide 2 shows one real line from Ares Capital's 10-Q (Insurity's subordinated loan: 10% PIK, principal up from $133.9M to $144.2M in nine months while fair value fell from $121.8M to $115.3M). From this episode on, the carousels use the LA Credit Files page logo (`brand/logo.png`), IBM Plex and the page's navy and gold.
+
+Data: `e05/data/watchlist.json`. Build: `python3 e05/src/watchlist.py && python3 e05/build.py` (reads `e04/data/borrower_panel.json`; same rules as Episode 04, no new tuning).
 
 ## Episode 04 at a glance
 

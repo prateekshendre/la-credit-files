@@ -1,0 +1,753 @@
+{
+ "date": "2026-09-30",
+ "performing_positions": 935,
+ "performing_principal": 36309.0,
+ "below98_principal": 10148.1,
+ "by_tells": [
+  {
+   "tells": 0,
+   "n": 637,
+   "par": 23456.1
+  },
+  {
+   "tells": 1,
+   "n": 131,
+   "par": 5174.9
+  },
+  {
+   "tells": 2,
+   "n": 126,
+   "par": 5141.4
+  },
+  {
+   "tells": 3,
+   "n": 41,
+   "par": 2536.6
+  }
+ ],
+ "watch": {
+  "positions": 41,
+  "borrowers": 38,
+  "principal": 2536.5,
+  "fair_value": 2288.3,
+  "cost": 2530.6,
+  "first_lien": 37,
+  "pik_share": 0.876
+ },
+ "software": {
+  "borrowers": 14,
+  "positions": 16,
+  "principal": 852.8
+ },
+ "shared": {
+  "PowerSchool (Severin Acquisition)": [
+   "ARCC",
+   "OBDC"
+  ],
+  "PDI TA Holdings": [
+   "OBDC",
+   "ARCC"
+  ],
+  "Optimizely": [
+   "OCSL",
+   "ARCC"
+  ]
+ },
+ "lenders": [
+  {
+   "lender": "ARCC",
+   "name": "Ares Capital",
+   "short": "Ares",
+   "n": 22,
+   "par": 1975.5,
+   "book": 19810.9,
+   "share": 0.1
+  },
+  {
+   "lender": "OBDC",
+   "name": "Blue Owl Capital Corp",
+   "short": "Blue Owl",
+   "n": 8,
+   "par": 385.6,
+   "book": 11776.3,
+   "share": 0.033
+  },
+  {
+   "lender": "TCPC",
+   "name": "BlackRock TCP Capital",
+   "short": "BlackRock TCP",
+   "n": 6,
+   "par": 82.0,
+   "book": 396.7,
+   "share": 0.207
+  },
+  {
+   "lender": "OCSL",
+   "name": "Oaktree Specialty Lending",
+   "short": "Oaktree",
+   "n": 3,
+   "par": 57.6,
+   "book": 2231.9,
+   "share": 0.026
+  },
+  {
+   "lender": "KBDC",
+   "name": "Kayne Anderson BDC",
+   "short": "Kayne",
+   "n": 2,
+   "par": 35.8,
+   "book": 2093.2,
+   "share": 0.017
+  }
+ ],
+ "backtest": {
+  "three_tells_n": 65,
+  "three_tells_bad": 19,
+  "rate": 0.2923076923076923,
+  "expected_bad": 12.0,
+  "score": [
+   {
+    "tells": 0,
+    "n": 1108,
+    "bad": 12,
+    "rate": 0.010830324909747292
+   },
+   {
+    "tells": 1,
+    "n": 236,
+    "bad": 18,
+    "rate": 0.07627118644067797
+   },
+   {
+    "tells": 2,
+    "n": 131,
+    "bad": 32,
+    "rate": 0.24427480916030533
+   },
+   {
+    "tells": 3,
+    "n": 65,
+    "bad": 19,
+    "rate": 0.2923076923076923
+   }
+  ],
+  "by_lender_group": {
+   "ARCC": {
+    "n": 35,
+    "bad": 6
+   },
+   "others": {
+    "n": 30,
+    "bad": 13
+   }
+  }
+ },
+ "rows": [
+  {
+   "borrower": "Adonis Acquisition Holdings",
+   "key": "adonis",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 317.9,
+   "fair_value": 306.0,
+   "cost": 317.9,
+   "mark": 96.3,
+   "pik_share": 0.819,
+   "fv_vs_cost": -0.037,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Plaskolite",
+   "key": "plaskolite ppc",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 277.9,
+   "fair_value": 264.0,
+   "cost": 277.8,
+   "mark": 95.0,
+   "pik_share": 0.973,
+   "fv_vs_cost": -0.05,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Himalaya TopCo (BCPE Hyperlink)",
+   "key": "himalaya",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 271.8,
+   "fair_value": 255.6,
+   "cost": 271.7,
+   "mark": 94.0,
+   "pik_share": 0.954,
+   "fv_vs_cost": -0.059,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Horizon Services (HGH Purchaser)",
+   "key": "hgh",
+   "lender": "OBDC",
+   "lender_name": "Blue Owl Capital Corp",
+   "principal": 210.8,
+   "fair_value": 196.2,
+   "cost": 210.2,
+   "mark": 93.1,
+   "pik_share": 0.944,
+   "fv_vs_cost": -0.066,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Insurity (Huskies Parent)",
+   "key": "huskies gi insurity",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 208.7,
+   "fair_value": 173.9,
+   "cost": 208.7,
+   "mark": 83.3,
+   "pik_share": 0.97,
+   "fv_vs_cost": -0.167,
+   "lien": "sub",
+   "software": true
+  },
+  {
+   "borrower": "Symplr Software",
+   "key": "symplr software",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 188.3,
+   "fair_value": 161.9,
+   "cost": 188.0,
+   "mark": 86.0,
+   "pik_share": 0.302,
+   "fv_vs_cost": -0.139,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "BVI Medical",
+   "key": "bvi medical",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 154.7,
+   "fair_value": 126.8,
+   "cost": 154.7,
+   "mark": 82.0,
+   "pik_share": 0.943,
+   "fv_vs_cost": -0.18,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "PowerSchool (Severin Acquisition)",
+   "key": "severin",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 147.7,
+   "fair_value": 140.3,
+   "cost": 147.6,
+   "mark": 95.0,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.049,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "ATI Restoration",
+   "key": "ati restoration",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 92.2,
+   "fair_value": 78.3,
+   "cost": 92.2,
+   "mark": 84.9,
+   "pik_share": 0.907,
+   "fv_vs_cost": -0.151,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "WebPT",
+   "key": "webpt",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 82.2,
+   "fair_value": 66.6,
+   "cost": 82.2,
+   "mark": 81.0,
+   "pik_share": 0.999,
+   "fv_vs_cost": -0.19,
+   "lien": "sub",
+   "software": true
+  },
+  {
+   "borrower": "Inovalon",
+   "key": "inovalon",
+   "lender": "OBDC",
+   "lender_name": "Blue Owl Capital Corp",
+   "principal": 69.5,
+   "fair_value": 58.4,
+   "cost": 69.5,
+   "mark": 84.0,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.16,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "Help/Systems (HS Purchaser)",
+   "key": "hs",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 65.2,
+   "fair_value": 56.1,
+   "cost": 64.9,
+   "mark": 86.0,
+   "pik_share": 0.983,
+   "fv_vs_cost": -0.136,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "Jobandtalent",
+   "key": "jobandtalent",
+   "lender": "TCPC",
+   "lender_name": "BlackRock TCP Capital",
+   "principal": 52.7,
+   "fair_value": 50.2,
+   "cost": 56.9,
+   "mark": 95.2,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.119,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "NMC Skincare",
+   "key": "nmc skincare",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 41.0,
+   "fair_value": 38.0,
+   "cost": 41.0,
+   "mark": 92.7,
+   "pik_share": 0.817,
+   "fv_vs_cost": -0.073,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Len the Plumber (Mario Midco)",
+   "key": "mario",
+   "lender": "OBDC",
+   "lender_name": "Blue Owl Capital Corp",
+   "principal": 39.0,
+   "fair_value": 32.9,
+   "cost": 38.4,
+   "mark": 84.3,
+   "pik_share": 0.976,
+   "fv_vs_cost": -0.143,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "USIC Holdings",
+   "key": "usic",
+   "lender": "OCSL",
+   "lender_name": "Oaktree Specialty Lending",
+   "principal": 29.6,
+   "fair_value": 26.9,
+   "cost": 29.4,
+   "mark": 90.9,
+   "pik_share": 0.199,
+   "fv_vs_cost": -0.083,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "TVG-MGT",
+   "key": "tvg mgt upper",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 28.9,
+   "fair_value": 27.5,
+   "cost": 28.9,
+   "mark": 95.2,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.048,
+   "lien": "sub",
+   "software": false
+  },
+  {
+   "borrower": "Connect America",
+   "key": "connect america com",
+   "lender": "KBDC",
+   "lender_name": "Kayne Anderson BDC",
+   "principal": 26.4,
+   "fair_value": 24.7,
+   "cost": 26.0,
+   "mark": 93.8,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.049,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Diligent",
+   "key": "diligent",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 24.9,
+   "fair_value": 24.0,
+   "cost": 24.8,
+   "mark": 96.4,
+   "pik_share": 0.145,
+   "fv_vs_cost": -0.032,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "The Shade Store",
+   "key": "shade store",
+   "lender": "OBDC",
+   "lender_name": "Blue Owl Capital Corp",
+   "principal": 24.1,
+   "fair_value": 16.1,
+   "cost": 19.9,
+   "mark": 67.0,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.191,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "PDI TA Holdings",
+   "key": "pdi ta",
+   "lender": "OBDC",
+   "lender_name": "Blue Owl Capital Corp",
+   "principal": 23.7,
+   "fair_value": 22.4,
+   "cost": 23.3,
+   "mark": 94.2,
+   "pik_share": 0.923,
+   "fv_vs_cost": -0.042,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Vertex Service Partners",
+   "key": "vertex service partners",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 23.2,
+   "fair_value": 19.5,
+   "cost": 23.2,
+   "mark": 84.1,
+   "pik_share": 0.802,
+   "fv_vs_cost": -0.159,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Phoenix Finance",
+   "key": "phoenix finance",
+   "lender": "OCSL",
+   "lender_name": "Oaktree Specialty Lending",
+   "principal": 16.7,
+   "fair_value": 15.4,
+   "cost": 16.6,
+   "mark": 92.2,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.072,
+   "lien": "2L",
+   "software": true
+  },
+  {
+   "borrower": "Beqom (SEP Eiger)",
+   "key": "sep eiger",
+   "lender": "TCPC",
+   "lender_name": "BlackRock TCP Capital",
+   "principal": 14.6,
+   "fair_value": 12.1,
+   "cost": 14.3,
+   "mark": 82.8,
+   "pik_share": 0.975,
+   "fv_vs_cost": -0.152,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "CoolSys",
+   "key": "coolsys",
+   "lender": "OBDC",
+   "lender_name": "Blue Owl Capital Corp",
+   "principal": 12.2,
+   "fair_value": 10.6,
+   "cost": 12.0,
+   "mark": 86.8,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.122,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "PDI TA Holdings",
+   "key": "pdi ta",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 11.4,
+   "fair_value": 10.6,
+   "cost": 11.4,
+   "mark": 93.0,
+   "pik_share": 0.781,
+   "fv_vs_cost": -0.07,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Optimizely",
+   "key": "optimizely north america",
+   "lender": "OCSL",
+   "lender_name": "Oaktree Specialty Lending",
+   "principal": 11.3,
+   "fair_value": 10.7,
+   "cost": 11.2,
+   "mark": 94.8,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.052,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "Allentown",
+   "key": "allentown",
+   "lender": "KBDC",
+   "lender_name": "Kayne Anderson BDC",
+   "principal": 9.4,
+   "fair_value": 8.4,
+   "cost": 9.3,
+   "mark": 90.0,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.097,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Worldwide Produce",
+   "key": "worldwide produce",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 9.1,
+   "fair_value": 8.1,
+   "cost": 9.1,
+   "mark": 89.0,
+   "pik_share": 0.967,
+   "fv_vs_cost": -0.11,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Optimizely",
+   "key": "optimizely north america",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 8.7,
+   "fair_value": 8.2,
+   "cost": 8.5,
+   "mark": 94.3,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.035,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "Mountaineer Merger",
+   "key": "mountaineer merger",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 7.6,
+   "fair_value": 7.2,
+   "cost": 7.5,
+   "mark": 94.7,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.04,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Pinnacle MEP",
+   "key": "pinnacle mep",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 7.5,
+   "fair_value": 6.6,
+   "cost": 7.5,
+   "mark": 88.0,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.12,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Docupace (Douglas Holdings)",
+   "key": "douglas",
+   "lender": "TCPC",
+   "lender_name": "BlackRock TCP Capital",
+   "principal": 6.6,
+   "fair_value": 6.3,
+   "cost": 6.6,
+   "mark": 94.9,
+   "pik_share": 0.129,
+   "fv_vs_cost": -0.044,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "Netceed (Reinstated NewCo)",
+   "key": "reinstated s r l",
+   "lender": "OBDC",
+   "lender_name": "Blue Owl Capital Corp",
+   "principal": 4.7,
+   "fair_value": 3.4,
+   "cost": 3.7,
+   "mark": 71.2,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.076,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Integrate.com",
+   "key": "integrate com",
+   "lender": "TCPC",
+   "lender_name": "BlackRock TCP Capital",
+   "principal": 3.9,
+   "fair_value": 3.4,
+   "cost": 3.8,
+   "mark": 88.1,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.106,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "Gotham Greens",
+   "key": "gotham greens pbc",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 3.3,
+   "fair_value": 3.0,
+   "cost": 3.1,
+   "mark": 90.9,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.032,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Accuserve Solutions",
+   "key": "accuserve solutions",
+   "lender": "TCPC",
+   "lender_name": "BlackRock TCP Capital",
+   "principal": 2.4,
+   "fair_value": 2.0,
+   "cost": 2.3,
+   "mark": 86.2,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.133,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "DFS Holding",
+   "key": "dfs",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 2.2,
+   "fair_value": 2.0,
+   "cost": 2.1,
+   "mark": 90.9,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.048,
+   "lien": "1L",
+   "software": false
+  },
+  {
+   "borrower": "Finalsite (Fusion Holding)",
+   "key": "fusion",
+   "lender": "TCPC",
+   "lender_name": "BlackRock TCP Capital",
+   "principal": 1.8,
+   "fair_value": 1.6,
+   "cost": 1.7,
+   "mark": 91.0,
+   "pik_share": 0.967,
+   "fv_vs_cost": -0.063,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "PowerSchool (Severin Acquisition)",
+   "key": "severin",
+   "lender": "OBDC",
+   "lender_name": "Blue Owl Capital Corp",
+   "principal": 1.6,
+   "fair_value": 1.5,
+   "cost": 1.6,
+   "mark": 95.6,
+   "pik_share": 1.0,
+   "fv_vs_cost": -0.035,
+   "lien": "1L",
+   "software": true
+  },
+  {
+   "borrower": "Revalize",
+   "key": "revalize",
+   "lender": "ARCC",
+   "lender_name": "Ares Capital",
+   "principal": 1.1,
+   "fair_value": 0.9,
+   "cost": 1.1,
+   "mark": 81.8,
+   "pik_share": 0.636,
+   "fv_vs_cost": -0.182,
+   "lien": "1L",
+   "software": true
+  }
+ ],
+ "example": {
+  "borrower": "Insurity (Huskies Parent, Inc., GI Insurity Parent LLC and GI Insurity TopCo LP)",
+  "lender": "Ares Capital",
+  "line": "Senior subordinated loan",
+  "source": "Ares Capital Form 10-Q, Sep 30, 2026, consolidated schedule of investments (SEC R page R5)",
+  "dec_2025": {
+   "principal": 133.9,
+   "cost": 133.9,
+   "fair_value": 121.8,
+   "pik": 0.1
+  },
+  "sep_2026": {
+   "principal": 144.2,
+   "cost": 144.2,
+   "fair_value": 115.3,
+   "pik": 0.1
+  },
+  "first_lien_1_sep_2026": {
+   "principal": 58.3,
+   "cost": 58.3,
+   "fair_value": 53.0,
+   "coupon": 0.0997,
+   "spread": 0.06,
+   "pik": 0.005
+  }
+ },
+ "funnel": {
+  "performing": 36309.0,
+  "one_plus": 12852.9,
+  "two_plus": 7678.0,
+  "three": 2536.6
+ }
+}
