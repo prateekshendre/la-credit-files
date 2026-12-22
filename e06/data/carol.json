@@ -1,0 +1,376 @@
+{
+ "dates": [
+  "2024-12-31",
+  "2025-09-30",
+  "2025-12-31",
+  "2026-09-30"
+ ],
+ "past": {
+  "n": 165,
+  "back": 33,
+  "still": 42,
+  "bad": 35,
+  "gone": 55,
+  "principal": 6639.3,
+  "principal_by_outcome": {
+   "back": 1342.2,
+   "still": 1975.7,
+   "bad": 1668.9,
+   "gone": 1652.5
+  },
+  "relapse": {
+   "back_by_sep25": 35,
+   "healthy": 14,
+   "left": 10,
+   "slipped": 11
+  }
+ },
+ "present": {
+  "n": 935,
+  "principal": 36309.0,
+  "by_signs": [
+   637,
+   131,
+   126,
+   41
+  ],
+  "below98": {
+   "2024-12-31": {
+    "n": 165,
+    "principal": 6639.3
+   },
+   "2025-12-31": {
+    "n": 172,
+    "principal": 6651.4
+   },
+   "2026-09-30": {
+    "n": 231,
+    "principal": 10148.1
+   }
+  }
+ },
+ "odds": {
+  "all": {
+   "n": 337,
+   "back": 64,
+   "still": 157,
+   "bad": 61,
+   "gone": 55
+  },
+  "held": {
+   "n": 282,
+   "back": 64,
+   "still": 157,
+   "bad": 61,
+   "gone": 0,
+   "back_rate": 0.22695035460992907,
+   "bad_rate": 0.21631205673758866
+  },
+  "from95to98": {
+   "n": 132,
+   "back": 52,
+   "still": 62,
+   "bad": 18,
+   "gone": 0,
+   "back_rate": 0.3939393939393939,
+   "bad_rate": 0.13636363636363635
+  },
+  "below95": {
+   "n": 150,
+   "back": 12,
+   "still": 95,
+   "bad": 43,
+   "gone": 0,
+   "back_rate": 0.08,
+   "bad_rate": 0.2866666666666667
+  },
+  "all_from95to98": {
+   "n": 157,
+   "back": 52,
+   "still": 62,
+   "bad": 18,
+   "gone": 25
+  },
+  "all_below95": {
+   "n": 180,
+   "back": 12,
+   "still": 95,
+   "bad": 43,
+   "gone": 30
+  },
+  "by_window": {
+   "2025-09-30": {
+    "from95to98": {
+     "n": 71,
+     "back": 31,
+     "still": 32,
+     "bad": 8,
+     "gone": 0,
+     "back_rate": 0.43661971830985913,
+     "bad_rate": 0.11267605633802817
+    },
+    "below95": {
+     "n": 65,
+     "back": 4,
+     "still": 45,
+     "bad": 16,
+     "gone": 0,
+     "back_rate": 0.06153846153846154,
+     "bad_rate": 0.24615384615384617
+    }
+   },
+   "2026-09-30": {
+    "from95to98": {
+     "n": 61,
+     "back": 21,
+     "still": 30,
+     "bad": 10,
+     "gone": 0,
+     "back_rate": 0.3442622950819672,
+     "bad_rate": 0.16393442622950818
+    },
+    "below95": {
+     "n": 85,
+     "back": 8,
+     "still": 50,
+     "bad": 27,
+     "gone": 0,
+     "back_rate": 0.09411764705882353,
+     "bad_rate": 0.3176470588235294
+    }
+   }
+  },
+  "below95_cash": {
+   "n": 83,
+   "back": 7,
+   "still": 52,
+   "bad": 24,
+   "gone": 0,
+   "back_rate": 0.08433734939759036,
+   "bad_rate": 0.2891566265060241
+  },
+  "below95_pik": {
+   "n": 67,
+   "back": 5,
+   "still": 43,
+   "bad": 19,
+   "gone": 0,
+   "back_rate": 0.07462686567164178,
+   "bad_rate": 0.2835820895522388
+  }
+ },
+ "saved": [
+  {
+   "borrower": "Physician Partners",
+   "filed_as": "Physician Partners, LLC",
+   "lender": "OBDC",
+   "from": "2025-12-31",
+   "to": "2026-09-30",
+   "mark0": 74.2,
+   "mark1": 99.3,
+   "principal0": 17.9,
+   "principal1": 17.9,
+   "equity_cost0": 0,
+   "equity_cost1": 0,
+   "signs0": 3,
+   "signs1": 0,
+   "restructured": false
+  },
+  {
+   "borrower": "Laboratories Bidco",
+   "filed_as": "Laboratories Bidco LLC and Laboratories Topco LLC",
+   "lender": "ARCC",
+   "from": "2025-12-31",
+   "to": "2026-09-30",
+   "mark0": 77.3,
+   "mark1": 100.0,
+   "principal0": 66.6,
+   "principal1": 68.4,
+   "equity_cost0": 4.6,
+   "equity_cost1": 4.6,
+   "signs0": 2,
+   "signs1": 0,
+   "restructured": false
+  },
+  {
+   "borrower": "Spanx",
+   "filed_as": "Spanx, LLC",
+   "lender": "OCSL",
+   "from": "2025-12-31",
+   "to": "2026-09-30",
+   "mark0": 79.4,
+   "mark1": 98.5,
+   "principal0": 18.2,
+   "principal1": 4.2,
+   "equity_cost0": 0,
+   "equity_cost1": 5.0,
+   "signs0": 2,
+   "signs1": 1,
+   "restructured": true
+  },
+  {
+   "borrower": "Aero Operating",
+   "filed_as": "Aero Operating LLC",
+   "lender": "ARCC",
+   "from": "2024-12-31",
+   "to": "2025-09-30",
+   "mark0": 85.3,
+   "mark1": 100.0,
+   "principal0": 37.3,
+   "principal1": 37.5,
+   "equity_cost0": 0,
+   "equity_cost1": 0,
+   "signs0": 2,
+   "signs1": 1,
+   "restructured": false
+  },
+  {
+   "borrower": "Ten-X",
+   "filed_as": "Ten-X LLC",
+   "lender": "OCSL",
+   "from": "2025-12-31",
+   "to": "2026-09-30",
+   "mark0": 87.9,
+   "mark1": 98.7,
+   "principal0": 19.4,
+   "principal1": 19.3,
+   "equity_cost0": 0,
+   "equity_cost1": 0,
+   "signs0": 2,
+   "signs1": 0,
+   "restructured": false
+  },
+  {
+   "borrower": "Novipax",
+   "filed_as": "Novipax Buyer, L.L.C. and Novipax Parent Holding Company, L.L.C.",
+   "lender": "ARCC",
+   "from": "2024-12-31",
+   "to": "2025-09-30",
+   "mark0": 91.5,
+   "mark1": 100.0,
+   "principal0": 22.4,
+   "principal1": 22.6,
+   "equity_cost0": 4.6,
+   "equity_cost1": 4.6,
+   "signs0": 3,
+   "signs1": 1,
+   "restructured": false
+  },
+  {
+   "borrower": "Pelican Products",
+   "filed_as": "Pelican Products, Inc.",
+   "lender": "ARCC",
+   "from": "2025-12-31",
+   "to": "2026-09-30",
+   "mark0": 92.0,
+   "mark1": 98.9,
+   "principal0": 62.2,
+   "principal1": 62.3,
+   "equity_cost0": 0,
+   "equity_cost1": 0,
+   "signs0": 2,
+   "signs1": 0,
+   "restructured": false
+  },
+  {
+   "borrower": "SelectQuote",
+   "filed_as": "SelectQuote, Inc.",
+   "lender": "ARCC",
+   "from": "2024-12-31",
+   "to": "2025-09-30",
+   "mark0": 93.0,
+   "mark1": 100.0,
+   "principal0": 21.4,
+   "principal1": 12.9,
+   "equity_cost0": 0.0,
+   "equity_cost1": 0.0,
+   "signs0": 2,
+   "signs1": 0,
+   "restructured": false
+  },
+  {
+   "borrower": "LJ Perimeter",
+   "filed_as": "LJ Perimeter Buyer, Inc. and LJ Perimeter Co-Invest, L.P.",
+   "lender": "ARCC",
+   "from": "2025-12-31",
+   "to": "2026-09-30",
+   "mark0": 93.1,
+   "mark1": 100.0,
+   "principal0": 39.0,
+   "principal1": 38.8,
+   "equity_cost0": 9.7,
+   "equity_cost1": 11.6,
+   "signs0": 2,
+   "signs1": 0,
+   "restructured": false
+  },
+  {
+   "borrower": "3 Step Sports",
+   "filed_as": "3 Step Sports LLC",
+   "lender": "ARCC",
+   "from": "2024-12-31",
+   "to": "2025-09-30",
+   "mark0": 93.6,
+   "mark1": 98.4,
+   "principal0": 12.5,
+   "principal1": 12.5,
+   "equity_cost0": 0,
+   "equity_cost1": 0,
+   "signs0": 3,
+   "signs1": 1,
+   "restructured": false
+  },
+  {
+   "borrower": "Beacon Wellness Brands",
+   "filed_as": "Beacon Wellness Brands, Inc. and CDI Holdings I Corp.",
+   "lender": "ARCC",
+   "from": "2025-12-31",
+   "to": "2026-09-30",
+   "mark0": 94.3,
+   "mark1": 100.0,
+   "principal0": 3.5,
+   "principal1": 3.4,
+   "equity_cost0": 6.1,
+   "equity_cost1": 6.1,
+   "signs0": 3,
+   "signs1": 1,
+   "restructured": false
+  },
+  {
+   "borrower": "Phoenix Operating",
+   "filed_as": "Phoenix Operating LLC",
+   "lender": "ARCC",
+   "from": "2025-12-31",
+   "to": "2026-09-30",
+   "mark0": 94.9,
+   "mark1": 98.4,
+   "principal0": 74.0,
+   "principal1": 107.1,
+   "equity_cost0": 0,
+   "equity_cost1": 0,
+   "signs0": 1,
+   "signs1": 0,
+   "restructured": false
+  }
+ ],
+ "call": {
+  "n": 231,
+  "from95to98": 103,
+  "below95": 128,
+  "expected": {
+   "back": 42.6,
+   "still": 108.2,
+   "bad": 42.4,
+   "gone": 37.7
+  },
+  "by": "2027-06-30"
+ },
+ "dickens": {
+  "source": "Charles Dickens, A Christmas Carol (1843), Stave Four. Public domain, Project Gutenberg eBook 46",
+  "text": [
+   "when I tried to see him and obtain a week's delay; and what I thought was a mere excuse to avoid me; turns out to have been quite true. He was not only very ill, but dying, then.",
+   "To whom will our debt be transferred?",
+   "I don't know. But before that time we shall be ready with the money; and even though we were not, it would be a bad fortune indeed to find so merciless a creditor in his successor."
+  ]
+ }
+}

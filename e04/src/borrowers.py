@@ -19,8 +19,9 @@ def kind(instr):
 
 def lien(instr):
     s = instr.lower()
-    if re.search(r'first lien|1st lien|sr secured|senior secured|unitranche|first out', s): return '1L'
+    # second lien first: Ares Capital writes "Second lien senior secured loan" (fixed Dec 22, 2026)
     if re.search(r'second lien|2nd lien|last out', s): return '2L'
+    if re.search(r'first lien|1st lien|sr secured|senior secured|unitranche|first out', s): return '1L'
     if re.search(r'subordinat|mezzanine|junior|unsecured|notes?|bond|debenture', s): return 'sub'
     return 'other'
 

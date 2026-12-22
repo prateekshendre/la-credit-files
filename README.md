@@ -5,6 +5,16 @@ Each episode ships as a LinkedIn carousel plus the data and code behind it, so e
 
 By Prateek Shendre. Over four years in structured credit risk and analytics at TCW in downtown LA. New episode every Tuesday on [LinkedIn](https://www.linkedin.com/in/prateek-shendre).
 
+## Start here
+
+Short on time? Three files show how this works:
+
+- **The latest finding:** [Episode 06, A credit carol](e06/out/LA_Credit_Files_E06.pdf). Loans that slip below 98 recover about as often as they go bad, and 95 is the line that separates them.
+- **The early-warning test behind it:** [`e04/src/analysis.py`](e04/src/analysis.py). Three signs, two nine-month windows, 1,540 positions, including the idea that failed and the loans it missed.
+- **The open calls:** by June 30, 2027, about 12 of the 41 loans in Episode 05 go bad, and of 231 loans marked below 98, about 43 recover and 42 go bad. Both get graded in public.
+
+This is a personal project built only from public filings. Corrections are welcome: open an issue.
+
 ## Episodes
 
 | # | Title | Data | Status |
@@ -14,6 +24,24 @@ By Prateek Shendre. Over four years in structured credit risk and analytics at T
 | 03 | Same loan, different price | Schedules of investments of 6 BDCs, Sep 30, 2026 | Published Dec 1, 2026 |
 | 04 | The mark moves last | Schedules of investments of 5 BDCs, Dec 2024 to Sep 2026 | Published Dec 8, 2026 |
 | 05 | The watch list | Schedules of investments of 5 BDCs, Sep 30, 2026 | Published Dec 15, 2026 |
+| 06 | A credit carol | Schedules of investments of 5 BDCs, Dec 2024 to Sep 2026 | Published Dec 22, 2026 |
+
+## Episode 06 at a glance
+
+The question: when a private loan slips below 98, does it ever come back?
+
+- **Past.** 165 loans at five BDCs were marked below 98 on Dec 31, 2024. By Sep 30, 2026: 33 were back at 98 or better, 42 were still below, 35 had gone bad and 55 had left the books (repaid, sold or swapped for equity).
+- **Recovery does not always stick.** 35 loans had recovered by Sep 30, 2025. A year later 14 were still healthy, 10 had left the books and 11 had slipped below 98 again (one of them on non-accrual).
+- **Present.** 935 performing loans at Sep 30, 2026; 637 show no warning sign and 41 show all three. Loans marked below 98 went from 172 to 231 during 2026.
+- **The 95 line.** Over two nine-month windows, loans marked 95 to 98 came back 39% of the time (52 of 132) and went bad 14%. Loans below 95 came back 8% of the time (12 of 150) and went bad 29%. The gap shows up in both windows (44% vs 6%, then 34% vs 9%). All together: 64 came back, 61 went bad.
+- **The 12 that came back from below 95** are named on slide 6. One of them, Spanx, came back because it was restructured: Oaktree's $18.2M loan became a $4.2M loan plus shares.
+- **The call.** Of the 231 loans below 98 today, about 43 recover and about 42 go bad by June 30, 2027. This applies past rates by starting mark (95 to 98, below 95), counting loans that left the books. It is a base rate, not a forecast for any company.
+
+Limits: the 95 line was found in this data, not set in advance. A loan at 97.9 needs far less to cross 98 than a loan at 80, so some of the gap is distance. Loans that left the books are not counted as recoveries even though some were repaid in full.
+
+Data: `e06/data/carol.json` (every number on the slides). Build: `python3 e06/src/carol.py && python3 e06/build.py`. The passage on slide 2 is from Charles Dickens, A Christmas Carol (1843), Stave Four.
+
+**Known issue, found Dec 22, 2026.** The lien label in `e04/data/borrower_panel.json` and `e05/data/watchlist.json` tags Ares Capital's "second lien senior secured" loans as first lien (29 Ares borrowers had one at Sep 30, 2026). No slide or headline number uses the label, except the same-loan disagreement test in Episode 04 that did not work anyway. The rule is fixed in `e04/src/borrowers.py`; the data files will be rebuilt with the Dec 31, 2026 filings.
 
 ## Episode 05 at a glance
 
