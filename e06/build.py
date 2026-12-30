@@ -11,7 +11,7 @@ ROOT = os.path.dirname(HERE)
 OUT = os.path.join(HERE, "out"); os.makedirs(OUT, exist_ok=True)
 C = json.load(open(os.path.join(HERE, "data", "carol.json")))
 LOGO = "data:image/png;base64," + base64.b64encode(open(os.path.join(ROOT, "brand", "logo.png"), "rb").read()).decode()
-N = 8
+N = 9
 PAST, NOW, ODDS, SAVED, CALL = C["past"], C["present"], C["odds"], C["saved"], C["call"]
 
 NAVY, NAVY2, GOLD = "#0D1B2A", "#16283B", "#F2B33D"
@@ -154,6 +154,11 @@ def frame(i, body, src, dark=False):
 </section>"""
 
 
+def short(t, top=1158):
+    """the one-line takeaway at the foot of every slide"""
+    return f'<div class="short" style="top:{top}px"><i>in short</i><p>{t}</p></div>'
+
+
 def spirit(kind, label):
     return f'<div class="spirit">{svg(120, 200, ghost(kind, 60, 118, .56))}<span>{label}</span></div>'
 
@@ -169,7 +174,7 @@ def s1():
     art += snow(1080, 1200, 230, keep=[(50, 60, 1010, 560), (150, 690, 930, 1140)])
     body = f"""<svg class="ov" width="1080" height="1350" viewBox="0 0 1080 1350">{art}</svg>
 <div class="cv-head"><img class="cv-logo" src="{LOGO}"><div class="cv-ep">Episode 06 · the Christmas file</div></div>
-<h1 class="cv">Scrooge was a<br>private lender<br><span class="g">His three ghosts just visited<br>{NOW['n']} real loans</span></h1>
+<h1 class="cv">Scrooge was a<br>private lender<br><span class="g">So I asked his three ghosts:<br>can a shaky loan be saved?</span></h1>
 <div class="cv-lab"><span style="left:132px">past</span><span style="left:420px">present</span><span style="left:708px">yet to come</span></div>"""
     return frame(1, body, "Ares · Blue Owl · BlackRock · Oaktree · Kayne Anderson. From public SEC filings. Not investment advice", dark=True)
 
@@ -185,23 +190,45 @@ def s2():
 <p>“I don't know. But before that time {H("we shall be ready with the money")}; and even though we were not, it would be a bad fortune indeed to find {H("so merciless a creditor in his successor")}.”</p>
 </div>"""
     notes = f"""<div class="bkn">
-<div class="note b1">wants an extension</div><div class="note b2">the loan gets assigned.<br>who holds it now?</div>
-<div class="note b3">betting on<br>a refinancing</div><div class="note b4">literally any<br>other lender</div>
+<div class="note b1">he needs more time</div><div class="note b2">the loan gets sold.<br>who owns it now?</div>
+<div class="note b3">hoping to<br>pay it off</div><div class="note b4">anyone but<br>Scrooge</div>
 {svg(250, 640, arrow(26, 156, -34, 172, RED, 10) + arrow(26, 292, -100, 288, RED, -8) + arrow(26, 402, -34, 400, RED, 8) + arrow(26, 556, -34, 542, RED, -10), "bka")}</div>"""
-    qs = [("past", "Past", "Where did 2024's troubled loans end up?"), ("present", "Present", "What's on the books right now?"),
-          ("yet", "Yet to come", "How many of them make it?")]
+    qs = [("past", "Past", "Did the shaky loans of 2024 recover?"), ("present", "Present", "How many are shaky right now?"),
+          ("yet", "Yet to come", "How many will be saved?")]
     q = "".join(f'<div class="gq">{svg(96, 150, ghost(k, 48, 88, .44))}<div><b>{t}</b><span>{d}</span></div></div>' for k, t, d in qs)
-    body = f"""<h2>Dickens wrote a loan<br>workout in 1843</h2>
-<p class="dek">Scrooge ran a small lending shop with one partner. Read it like a credit file and it still works</p>
+    body = f"""<h2>In 1843, Dickens wrote<br>about a loan in trouble</h2>
+<p class="dek">Scrooge lent people money. This is what happens to one of his loans, and it still happens today</p>
 <div class="bk2">{page}{notes}</div>
 <div class="gqs">{q}</div>"""
     return frame(2, body, "Charles Dickens, A Christmas Carol (1843), Stave Four, Project Gutenberg eBook 46. Highlights and notes mine. Loan data on the next slides: SEC EDGAR")
 
 
-# ------------------------------------------------------------------ 3 past
+# ------------------------------------------------------------------ 3 how to read it
 def s3():
-    order = [("back", "back to health", "marked 98 or better", PINE), ("still", "still slipping", "marked below 98", GOLD),
-             ("bad", "went bad", "non-accrual, or marked down 10+ points", RED), ("gone", "off the books", "repaid, sold or swapped for equity", "#AEB7C2")]
+    q, hi, lo = NOW["by_price"], ODDS["from95to98"], ODDS["below95"]
+    assert sum(q.values()) == NOW["n"]
+    one_in = round(1 / lo["back_rate"])
+    Z = [("healthy", "98 or more", "Healthy", "The lender expects its money back", PINE, "#EAF4EE", 0, 210, "back", None),
+         ("slipping", "95 to 98", "Slipping", "Something is a little off", "#C98A12", "#FFF6DF", 210, 250, "still", f"about {round(10 * hi['back_rate'])} in 10 recover in 9 months"),
+         ("trouble", "below 95", "In trouble", "The lender doubts it gets it all back", RED, "#FCEBE9", 460, 300, "bad", f"about 1 in {one_in} recover in 9 months")]
+    zones = ""
+    for k, rng, t, d, c, bg, y, h, cd, odds in Z:
+        zones += f"""<div class="z" style="top:{y}px;height:{h - 10}px;background:{bg}"><div class="zr" style="color:{c}">{rng}</div>
+<div class="zt"><b>{t}</b><span>{d}</span>{f'<em style="background:{c}">{odds}</em>' if odds else ""}</div>
+<div class="zn"><b>{q[k]}</b><span>loans today</span></div></div>"""
+    cane = '<defs><pattern id="cg" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="30" height="30" fill="#fff"/><rect width="15" height="30" fill="#D64545"/></pattern></defs>'
+    cane += f'<path d="M35 740 L35 62 C35 8 108 8 108 62" fill="none" stroke="{INK}" stroke-width="42" stroke-linecap="round"/><path d="M35 740 L35 62 C35 8 108 8 108 62" fill="none" stroke="url(#cg)" stroke-width="35" stroke-linecap="round"/>'
+    body = f"""<h2>One thing to know first: every loan has a price out of 100</h2>
+<p class="dek">Lenders publish it each quarter. 100 means the loan is worth every dollar they lent. The lower it goes, the more worried they are</p>
+<div class="zw">{svg(150, 780, cane, "zc")}{zones}</div>
+{short(f"A small slip can heal. Below 95, it rarely does")}"""
+    return frame(3, body, "Recover = price back to 98 or more nine months later, among loans still held. Loans today = Sep 30, 2026. The three names are mine; filings call the price fair value. Source: SEC filings of five public lenders")
+
+
+# ------------------------------------------------------------------ 4 past
+def s4():
+    order = [("back", "recovered", "price back to 98 or more", PINE), ("still", "still shaky", "price still below 98", GOLD),
+             ("bad", "went bad", "stopped paying interest, or fell 10+ more points", RED), ("gone", "gone", "repaid, sold or turned into shares", "#AEB7C2")]
     Hh, gap, k = 580, 24, 580 / PAST["n"]
     g = f'<rect x="0" y="36" width="46" height="{Hh}" rx="4" fill="{INK}"/>'
     y0, y1 = 36, 0; labs = ""
@@ -211,21 +238,15 @@ def s3():
         g += f'<rect x="{x1}" y="{y1:.1f}" width="22" height="{h:.1f}" rx="3" fill="{c}"/>'
         labs += f'<div class="sk" style="top:{y1 + h / 2:.0f}px"><b style="color:{c if s != "gone" else SUB}">{PAST[s]}</b><div><strong>{t}</strong><span>{d}</span></div></div>'
         y0 += h; y1 += h + gap
-    R = PAST["relapse"]; sq = ""
-    for i in range(R["back_by_sep25"]):
-        c = PINE if i < R["healthy"] else ("#C9D0D8" if i < R["healthy"] + R["left"] else RED)
-        sq += f'<rect x="{i * 26.5:.1f}" y="0" width="21" height="30" rx="4" fill="{c}"/>'
     body = f"""{spirit("past", "the ghost of<br>loans past")}
-<h2 class="gh">{PAST['n']} loans were slipping in 2024. One in five came back</h2>
-<p class="dek">Every loan at five public lenders (BDCs) marked below 98 cents on Dec 31, 2024, followed for 21 months</p>
+<h2 class="gh">{PAST['n']} loans were shaky in 2024. One in five recovered</h2>
+<p class="dek">Every loan priced below 98 at five public lenders at the end of 2024, checked again 21 months later</p>
 <div class="skw">{svg(470, 656, g, style="overflow:visible")}<div class="skt">{PAST['n']}<br>loans</div>{labs}</div>
-<div class="rel"><div><b>Getting better doesn't always stick.</b> {R['back_by_sep25']} of these had recovered by Sep 2025. One year on:</div>
-{svg(930, 30, sq)}
-<div class="relk"><span><i style="background:{PINE}"></i>{R['healthy']} still healthy</span><span><i style="background:#C9D0D8"></i>{R['left']} left the books</span><span><i style="background:{RED}"></i>{R['slipped']} slipped again</span></div></div>"""
-    return frame(3, body, "One loan = one lender's debt in one company. Mark = fair value / principal. Source: 10-Q and 10-K schedules of investments of the BDCs run by Ares, Blue Owl, BlackRock TCP, Oaktree and Kayne Anderson")
+{short("A shaky loan was about as likely to go bad as to get better")}"""
+    return frame(4, body, "Shaky = price below 98. Went bad = on non-accrual at Sep 30, 2026, or down 10+ points. Lenders: the public funds (BDCs) run by Ares, Blue Owl, BlackRock TCP, Oaktree and Kayne Anderson")
 
 
-# ------------------------------------------------------------------ 4 present: the tree
+# ------------------------------------------------------------------ 5 present: the tree
 def tree(w, h, n):
     """n points inside a three-tier tree, on a jittered hex grid sized so exactly n fit"""
     tiers = [(0, .40, .02, .44), (.24, .70, .16, .72), (.52, 1.0, .30, 1.0)]
@@ -242,40 +263,39 @@ def tree(w, h, n):
     return pts, s
 
 
-def s4():
-    W, H = 790, 736; pts, s = tree(W, H, NOW["n"]); idx = list(range(len(pts))); rnd.shuffle(idx)
-    lvl = {}; p = 0
-    # the 41 red lights are spread out so none touch; the rest fall at random
-    reds = []
+def s5():
+    W, H = 760, 690; pts, s = tree(W, H, NOW["n"]); idx = list(range(len(pts))); rnd.shuffle(idx)
+    q = NOW["by_price"]; lvl = {}; reds = []
+    # red lights are spread out so none touch; the rest fall at random
     for i in idx:
-        if len(reds) < NOW["by_signs"][3] and all(math.dist(pts[i], pts[j]) > s * 3.1 for j in reds): reds.append(i)
-    assert len(reds) == NOW["by_signs"][3]
-    for i in reds: lvl[i] = 3
+        if len(reds) < q["trouble"] and all(math.dist(pts[i], pts[j]) > s * 1.8 for j in reds): reds.append(i)
+    assert len(reds) == q["trouble"]
+    for i in reds: lvl[i] = "trouble"
     rest = [i for i in idx if i not in lvl]
-    for t in (2, 1, 0):
-        for i in rest[:NOW["by_signs"][t]]: lvl[i] = t
-        rest = rest[NOW["by_signs"][t]:]
-    col = {0: PINE, 1: "#F6DFA6", 2: GOLD, 3: "#FF5A52"}; rad = {0: s * .36, 1: s * .36, 2: s * .42, 3: s * .6}
-    g = f'<rect x="{W / 2 - 42}" y="{H + 6}" width="84" height="62" fill="#5B3D22"/>'
-    for t in (0, 1, 2, 3):
+    for k, i in enumerate(rest): lvl[i] = "slipping" if k < q["slipping"] else "healthy"
+    col = {"healthy": PINE, "slipping": GOLD, "trouble": "#FF5A52"}; rad = {"healthy": s * .36, "slipping": s * .44, "trouble": s * .5}
+    g = f'<rect x="{W / 2 - 38}" y="{H + 4}" width="76" height="60" fill="#5B3D22"/>'
+    for t in col:
         for i, (x, y) in enumerate(pts):
             if lvl[i] != t: continue
-            if t == 3: g += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{s * 1.35:.1f}" fill="#FF5A52" opacity=".26"/>'
+            if t == "trouble": g += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{s * .95:.1f}" fill="#FF5A52" opacity=".22"/>'
             g += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{rad[t]:.1f}" fill="{col[t]}"/>'
-    g += f'<circle cx="{W / 2}" cy="-34" r="56" fill="{GOLD}" opacity=".18"/>' + star(W / 2, -34, 38)
-    q = NOW["by_signs"]; b8 = NOW["below98"]
-    leg = "".join(f'<div><i style="background:{col[t]}"></i><b>{q[t]}</b><span>{l}</span></div>' for t, l in ((0, "no warning sign"), (1, "one sign"), (2, "two signs"), (3, "all three")))
-    body = f"""<svg class="ov" width="1080" height="1350" viewBox="0 0 1080 1350">{snow(1080, 1190, 130, 11, (.12, .5), [(50, 60, 1020, 330), (60, 420, 300, 760), (790, 450, 1020, 610), (225, 330, 1040, 1190)])}
-<path d="M0 1212 Q240 1176 540 1204 T1080 1196 L1080 1350 L0 1350 Z" fill="#E9F0F6"/><g transform="translate(206 408)">{g}</g></svg>
+    g += f'<circle cx="{W / 2}" cy="-34" r="54" fill="{GOLD}" opacity=".18"/>' + star(W / 2, -34, 36)
+    a, z = NOW["below98"]["2025-12-31"]["n"], NOW["below98"]["2026-09-30"]["n"]
+    leg = "".join(f'<div><i style="background:{col[t]}"></i><b>{q[t]}</b><span>{l}</span></div>' for t, l in (("healthy", "healthy<br>(98 or more)"), ("slipping", "slipping<br>(95 to 98)"), ("trouble", "in trouble<br>(below 95)")))
+    body = f"""<svg class="ov" width="1080" height="1350" viewBox="0 0 1080 1350">{snow(1080, 1110, 130, 11, (.12, .5), [(50, 60, 1020, 330), (60, 400, 300, 760), (790, 420, 1020, 610), (225, 310, 1040, 1110)])}
+<path d="M0 1138 Q240 1102 540 1130 T1080 1122 L1080 1350 L0 1350 Z" fill="#E9F0F6"/><g transform="translate(228 384)">{g}</g></svg>
 {spirit("present", "the ghost of<br>loans present")}
-<h2 class="gh wh">{NOW['n']} loans on the tree<br>{q[3]} of them burn red</h2>
-<p class="dek dk">One light, one loan still paying on Sep 30, 2026. The signs: marked below 98, interest paid in more debt, value 3%+ under cost</p>
+<h2 class="gh wh">{NOW['n']} loans on the tree<br>{q['trouble']} of them burn red</h2>
+<p class="dek dk">Every light is one real loan, colored by its price on Sep 30, 2026</p>
 <div class="leg">{leg}</div>
-<div class="rise"><b>{b8['2025-12-31']['n']} → {b8['2026-09-30']['n']}</b><span>loans marked below 98, since the start of 2026</span></div>"""
-    return frame(4, body, "Source: Sep 30, 2026 schedules of investments of the BDCs run by Ares, Blue Owl, BlackRock TCP, Oaktree and Kayne Anderson" + ". The 41 are named in Episode 05", dark=True)
+<div class="rise"><b>{a} → {z}</b><span>loans priced below 98, start of 2026 to now</span></div>
+{short(f"3 in 4 are fine, but the shaky pile grew by a third")}"""
+    assert round(4 * q["healthy"] / NOW["n"], 1) == 3.0 and .3 < z / a - 1 < .37
+    return frame(5, body, "Performing loans of $1M or more at the public funds (BDCs) run by Ares, Blue Owl, BlackRock TCP, Oaktree and Kayne Anderson. Source: Sep 30, 2026 filings, SEC EDGAR", dark=True)
 
 
-# ------------------------------------------------------------------ 5 candles
+# ------------------------------------------------------------------ 6 candles
 def candle(x, y, st):
     wax = {"back": "#FFFFFF", "still": "#FFFFFF", "bad": "#C2C9D1"}[st]
     g = f'<rect x="{x + 7}" y="{y + 18}" width="14" height="22" rx="2" fill="{wax}" stroke="{INK if st == "back" else "#AEB7C2"}" stroke-width="2"/>'
@@ -294,20 +314,21 @@ def candles(o, cols=14):
     return svg(cols * 30, math.ceil(len(seq) / cols) * 53 + 4, g)
 
 
-def s5():
-    hi, lo, al = ODDS["from95to98"], ODDS["below95"], ODDS["held"]
-    pan = lambda t, o, c: f"""<div class="cp {c}"><div class="cpt">{t}</div>
-<div class="cpn"><b>{100 * o['back_rate']:.0f}%</b><span>came back<br>({o['back']} of {o['n']})</span><b class="r">{100 * o['bad_rate']:.0f}%</b><span>went bad<br>({o['bad']} of {o['n']})</span></div>{candles(o)}</div>"""
-    body = f"""<h2>Can a slipping loan be saved? Check which side of 95 it's on</h2>
-<p class="dek">Every loan marked below 98 at the start of two nine-month windows, and where it was at the end. One candle, one loan</p>
-<div class="cps">{pan("Marked 95 to 98", hi, "")}{pan("Marked below 95", lo, "lo")}</div>
-<div class="ck"><span>{svg(28, 42, candle(0, 2, "back"))}back to 98 or better</span><span>{svg(28, 42, candle(0, 2, "still"))}still below 98</span><span>{svg(28, 42, candle(0, 2, "bad"))}went bad</span></div>
-<div class="note n5">all together: {al['back']} came back,<br>{al['bad']} went bad. close to a coin flip</div>"""
-    return frame(5, body, f"Windows: Dec 2024 to Sep 2025 and Dec 2025 to Sep 2026. {ODDS['all']['gone']} loans that left the books are not shown. Went bad = non-accrual or marked down 10+ points")
-
-
-# ------------------------------------------------------------------ 6 the twelve
 def s6():
+    hi, lo = ODDS["from95to98"], ODDS["below95"]
+    assert round(10 * hi["back_rate"]) == 4 and round(1 / lo["back_rate"]) == 12 and 3 < lo["bad"] / lo["back"] < 4
+    pan = lambda t, o, c: f"""<div class="cp {c}"><div class="cpt">{t}</div>
+<div class="cpn"><b>{100 * o['back_rate']:.0f}%</b><span>recovered<br>({o['back']} of {o['n']})</span><b class="r">{100 * o['bad_rate']:.0f}%</b><span>went bad<br>({o['bad']} of {o['n']})</span></div>{candles(o)}</div>"""
+    body = f"""<h2>A small slip: 4 in 10 recover<br>A big slip: 1 in 12</h2>
+<p class="dek">Every loan priced below 98, and where it stood nine months later. One candle is one loan</p>
+<div class="cps">{pan("Slipping: 95 to 98", hi, "")}{pan("In trouble: below 95", lo, "lo")}</div>
+<div class="ck"><span>{svg(28, 42, candle(0, 2, "back"))}recovered</span><span>{svg(28, 42, candle(0, 2, "still"))}still shaky</span><span>{svg(28, 42, candle(0, 2, "bad"))}went bad</span></div>
+{short("Below 95, going bad was 3 times as likely as recovering")}"""
+    return frame(6, body, f"Two nine-month stretches: Dec 2024 to Sep 2025, Dec 2025 to Sep 2026. {ODDS['all']['gone']} loans that were repaid, sold or swapped are not shown. Went bad = non-accrual, or down 10+ points")
+
+
+# ------------------------------------------------------------------ 7 the twelve
+def s7():
     lo, hi = 70, 100; X = lambda v: (v - lo) / (hi - lo) * 500
     rows = ""
     for r in SAVED:
@@ -321,53 +342,54 @@ def s6():
     defs = f'<svg width="0" height="0" style="position:absolute"><defs><pattern id="cane" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="22" height="22" fill="#fff"/><rect width="11" height="22" fill="{RED}"/></pattern><pattern id="cane2" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="22" height="22" fill="#fff"/><rect width="11" height="22" fill="#C2C9D1"/></pattern></defs></svg>'
     n = ODDS["below95"]["n"]; sp = next(r for r in SAVED if r["borrower"] == "Spanx")
     body = f"""{defs}<h2>The 12 loans of Christmas: the only ones back from below 95</h2>
-<p class="dek">{len(SAVED)} of {n}. Each candy cane runs from the mark at the start to the mark nine months later, in cents on the dollar</p>
+<p class="dek">{len(SAVED)} out of {n}. Each candy cane is the climb: the price at the start on the left, nine months later on the right</p>
 <div class="tws">{rows}</div>
 <div class="twf"><div class="note t1">Pelican is from Torrance.<br>one for the home team</div>
-<p><b>Spanx is the gray cane.</b> Oaktree's ${sp['principal0']:.1f}M loan became a ${sp['principal1']:.1f}M loan plus shares in the new company. The price healed because the debt was cut</p></div>"""
-    return frame(6, body, f"{sum(r['from'] == '2024-12-31' for r in SAVED)} of the 12 are from the Dec 2024 to Sep 2025 window, {sum(r['from'] == '2025-12-31' for r in SAVED)} from Dec 2025 to Sep 2026. Dashed line = 95. Mark = fair value / principal of the lender's debt. Source: BDC schedules of investments, SEC EDGAR")
+<p><b>Spanx is gray for a reason.</b> Its lender, Oaktree, cut a ${sp['principal0']:.1f}M loan to ${sp['principal1']:.1f}M and took shares instead. Less debt, better price</p></div>
+{short("Coming back from deep trouble happens. It's just rare")}"""
+    return frame(7, body, f"{sum(r['from'] == '2024-12-31' for r in SAVED)} of the 12 are from the Dec 2024 to Sep 2025 window, {sum(r['from'] == '2025-12-31' for r in SAVED)} from Dec 2025 to Sep 2026. Dashed line = 95. Small tag = the lender. Price = fair value / principal. Source: SEC filings")
 
 
-# ------------------------------------------------------------------ 7 yet to come
+# ------------------------------------------------------------------ 8 yet to come
 def gift(x, y, c, r, sz=36):
     m = x + sz / 2
     return (f'<rect x="{x}" y="{y + 8}" width="{sz}" height="{sz - 8}" rx="3" fill="{c}"/><rect x="{m - 3}" y="{y + 8}" width="6" height="{sz - 8}" fill="{r}"/>'
             f'<path d="M{m} {y + 8} C{m - 14} {y - 5} {m - 15} {y + 8} {m} {y + 8} C{m + 14} {y - 5} {m + 15} {y + 8} {m} {y + 8}" fill="none" stroke="{r if r != "#fff" else c}" stroke-width="3"/>')
 
 
-def s7():
+def s8():
     E = CALL["expected"]; bk, bd = round(E["back"]), round(E["bad"]); n = CALL["n"]; cols = 21
     g = ""
     for i in range(n):
         c, r = (PINE, GOLD) if i < bk else ((RED, "#fff") if i < bk + bd else ("#D5DAE0", "#AEB7C2"))
-        g += gift((i % cols) * 44.6, (i // cols) * 53 + 6, c, r)
-    tl = [("Late Feb 2027", "Dec 31 10-Ks: first peek"), ("Aug 2027", "June 30 10-Qs: every box opened")]
+        g += gift((i % cols) * 44.6, (i // cols) * 50 + 6, c, r)
+    tl = [("Late Feb 2027", "Year-end reports: a first peek"), ("Aug 2027", "June reports: open every box")]
     body = f"""{spirit("yet", "the ghost of loans<br>yet to come")}
-<h2 class="gh">My call for June 2027:<br>{bk} saved, {bd} gone bad</h2>
-<p class="dek">{n} loans sit below 98 today. If the next nine months look like the last two years, this is how the boxes open</p>
-<div class="gf">{svg(int(cols * 44.6), math.ceil(n / cols) * 53 + 6, g)}</div>
-<div class="gk"><div><b style="color:{PINE}">{bk}</b><span>back to 98<br>or better</span></div><div><b style="color:{RED}">{bd}</b><span>on non-accrual or<br>down 10+ points</span></div>
-<div><b style="color:{SUB}">{n - bk - bd}</b><span>still slipping,<br>repaid or sold</span></div></div>
-<div class="tl2"><div class="tp on"><i></i><b>Today</b><span>{CALL['from95to98']} at 95 to 98, {CALL['below95']} below 95</span></div>{"".join(f'<div class="tp"><i></i><b>{a}</b><span>{t}</span></div>' for a, t in tl)}</div>
-<div class="note n7">no peeking. graded in public</div>"""
-    return frame(7, body, "Past rates by starting mark (95 to 98, below 95), including loans that left the books, applied to today's loans. A base rate, not a forecast for any company. My call on last week's 41 (about 12 go bad) still stands")
+<h2 class="gh">My guess for June 2027:<br>{bk} saved, {bd} gone bad</h2>
+<p class="dek">{n} loans are priced below 98 today. If they behave like the last two years' did, this is what's in the boxes</p>
+<div class="gf">{svg(int(cols * 44.6), math.ceil(n / cols) * 50 + 6, g)}</div>
+<div class="gk"><div><b style="color:{PINE}">{bk}</b><span>recover<br>(back to 98+)</span></div><div><b style="color:{RED}">{bd}</b><span>go bad</span></div>
+<div><b style="color:{SUB}">{n - bk - bd}</b><span>still shaky,<br>repaid or sold</span></div></div>
+<div class="tl2"><div class="tp on"><i></i><b>Today</b><span>{CALL['from95to98']} slipping, {CALL['below95']} in trouble</span></div>{"".join(f'<div class="tp"><i></i><b>{a}</b><span>{t}</span></div>' for a, t in tl)}</div>
+{short("About as many rescues as failures. I'll check in August")}"""
+    return frame(8, body, "Past recovery and failure rates for each price group, applied to today's loans. An average, not a view on any company. Last week's call (about 12 of 41 go bad) still stands")
 
 
-# ------------------------------------------------------------------ 8 close
-def s8():
+# ------------------------------------------------------------------ 9 close
+def s9():
     eps = [("01", "LA runs more credit than you think"), ("02", "Inside Ares Capital's loan book"), ("03", "Same loan, different price"),
            ("04", "The mark moves last"), ("05", "The watch list"), ("06", "A credit carol")]
     series = "".join(f'<div class="ep {"now" if k == "06" else ""}"><span>{k}</span>{t}</div>' for k, t in eps)
     art = palm(872, 1192, 240, -14, 4) + palm(990, 1172, 180, 8, 6) + '<path d="M0 1212 Q240 1186 540 1206 T1080 1150 L1080 1350 L0 1350 Z" fill="#E9F0F6"/>' + snow(1080, 1160, 150, 21, (.12, .5), [(50, 60, 1020, 860), (50, 960, 690, 1160)])
     body = f"""<svg class="ov" width="1080" height="1350" viewBox="0 0 1080 1350">{art}</svg>
 <div class="cl-top"><img class="cl-logo" src="{LOGO}"><div><div class="cl-h">How I ran it</div>
-<p class="cl-p">Schedules of investments from the 10-Q and 10-K filings of five BDCs at Dec 2024, Sep 2025, Dec 2025 and Sep 2026. Same loans and same rules as Episodes 04 and 05. The 95 line comes from this data, so treat it as a finding to test, not a law. All 12 recoveries were checked line by line against the filings. Nothing here is investment advice</p></div></div>
+<p class="cl-p">Five public lenders (called BDCs) must list every loan and its price in their SEC filings. I followed the same loans through four reports, from Dec 2024 to Sep 2026. I found the 95 line in this data, so treat it as a clue, not a law. The 12 recoveries were checked line by line against the filings. Nothing here is investment advice</p></div></div>
 <div class="series">{series}</div>
 <div class="cl-ask">Which loan gets saved in 2027?<br><span class="g">Name one in the comments</span></div>
 <div class="cl-gh">Every loan, with the code: <b>github.com/prateekshendre/la-credit-files</b></div>
 <div class="cl-f">Follow for one LA credit file every Tuesday</div>
-<div class="note n8">merry Christmas from LA Credit Files.<br>next file: Jan 5, inside Oaktree Specialty Lending</div>"""
-    return frame(8, body, "LA Credit Files · Episode 06 · A credit carol · Prateek Shendre", dark=True)
+<div class="note n8">merry Christmas from LA Credit Files.<br>next file: Dec 29, the year in five charts</div>"""
+    return frame(9, body, "LA Credit Files · Episode 06 · A credit carol · Prateek Shendre", dark=True)
 
 
 # ------------------------------------------------------------------ css
@@ -409,6 +431,17 @@ svg.ov {{ position: absolute; left: 0; top: 0; pointer-events: none; }}
 .hlx {{ font-style: normal; background: linear-gradient(transparent 12%, {HL} 12%, {HL} 92%, transparent 92%); padding: 0 6px; margin-left: -6px; }}
 .hl {{ background: linear-gradient(transparent 14%, {HL} 14%, {HL} 90%, transparent 90%); padding: 0 4px; }}
 
+.short {{ position: absolute; left: 72px; right: 72px; display: flex; align-items: center; gap: 20px; }}
+.short i {{ font-family: Pen; font-weight: 700; font-style: normal; font-size: 30px; color: {RED}; white-space: nowrap; transform: rotate(-4deg); }}
+.short p {{ font-weight: 600; font-size: 27px; line-height: 1.3; color: {INK}; background: {HL}; padding: 9px 18px 10px; }}
+/* guide */
+.zw {{ position: relative; margin-top: 34px; height: 770px; }} svg.zc {{ position: absolute; left: 0; top: 0; }}
+.z {{ position: absolute; left: 150px; right: 0; display: grid; grid-template-columns: 206px minmax(0, 1fr) 118px; gap: 14px; align-items: center; padding: 0 26px 0 28px; border-radius: 6px; }}
+.zr {{ font-family: Mono; font-weight: 600; font-size: 33px; white-space: nowrap; }}
+.zt b {{ display: block; font-size: 38px; letter-spacing: -.01em; }} .zt span {{ display: block; font-size: 22px; line-height: 1.3; color: {SUB}; margin-top: 4px; }}
+.zt em {{ display: inline-block; font-style: normal; font-weight: 600; font-size: 21.5px; color: #fff; padding: 5px 12px 6px; border-radius: 5px; margin-top: 14px; white-space: nowrap; }}
+.zn {{ text-align: right; }} .zn b {{ font-family: Mono; font-weight: 600; font-size: 48px; }} .zn span {{ display: block; font-size: 19px; color: {SUB}; }}
+
 /* 1 */
 .cv-head {{ position: relative; display: flex; align-items: center; gap: 18px; }}
 .cv-logo {{ width: 74px; height: 74px; border-radius: 8px; }} .cv-ep {{ font-family: Mono; font-weight: 600; font-size: 24px; color: {GOLD}; }}
@@ -417,6 +450,7 @@ h1.cv .g {{ font-size: 54px; line-height: 1.1; letter-spacing: -.02em; display: 
 .cv-lab span {{ position: absolute; top: 1070px; width: 240px; text-align: center; font-family: Pen; font-weight: 700; font-size: 38px; color: #fff; text-shadow: 0 0 14px #0D1B2A, 0 0 8px #0D1B2A, 0 0 4px #0D1B2A; }}
 
 /* 2 */
+.gq span {{ max-width: 190px; }}
 .bk2 {{ display: grid; grid-template-columns: 640px 1fr; margin-top: 30px; }}
 .book {{ background: #FBF5E6; border: 1px solid #E4D9BC; border-left: 14px solid #7A2E2E; box-shadow: 0 10px 26px rgba(20,32,46,.14); padding: 28px 38px 30px 36px; font-family: 'Serif'; color: #2B2419; transform: rotate(-.6deg); }}
 .bk-t {{ font-size: 17px; font-weight: 600; text-align: center; color: #7A6B4C; margin-bottom: 18px; }}
@@ -439,7 +473,7 @@ svg.bka {{ position: absolute; left: 0; top: 0; overflow: visible; }}
 /* 4 */
 .leg {{ position: absolute; left: 72px; top: 440px; }}
 .leg div {{ display: grid; grid-template-columns: 24px auto; column-gap: 10px; align-items: center; margin-bottom: 14px; }}
-.leg i {{ width: 19px; height: 19px; border-radius: 50%; }} .leg b {{ font-family: Mono; font-weight: 600; font-size: 34px; color: #fff; }} .leg span {{ grid-column: 2; font-size: 19px; color: #B9C6D3; margin-top: -4px; }}
+.leg i {{ width: 19px; height: 19px; border-radius: 50%; }} .leg b {{ font-family: Mono; font-weight: 600; font-size: 34px; color: #fff; }} .leg span {{ grid-column: 2; font-size: 19px; line-height: 1.25; color: #B9C6D3; margin-top: -4px; }}
 .rise {{ position: absolute; right: 72px; top: 452px; width: 210px; text-align: right; }} .rise b {{ font-family: Mono; font-weight: 600; font-size: 33px; color: {GOLD}; white-space: nowrap; }} .rise span {{ display: block; font-size: 19px; line-height: 1.3; color: #B9C6D3; margin-top: 4px; }}
 
 /* 5 */
@@ -453,7 +487,7 @@ svg.bka {{ position: absolute; left: 0; top: 0; overflow: visible; }}
 
 /* 6 */
 .tws {{ margin-top: 20px; }}
-.tw {{ display: grid; grid-template-columns: 256px 88px 500px 1fr; gap: 10px; align-items: center; border-bottom: 1px solid {LINE}; padding: 7.5px 0; }}
+.tw {{ display: grid; grid-template-columns: 256px 88px 500px 1fr; gap: 10px; align-items: center; border-bottom: 1px solid {LINE}; padding: 5px 0; }}
 .twn {{ font-weight: 600; font-size: 22px; white-space: nowrap; }} .tw > b {{ font-family: Mono; font-weight: 600; font-size: 22px; text-align: right; }}
 .cm {{ font-family: Mono; font-weight: 600; font-size: 20px; fill: {SUB}; }}
 .twf {{ display: grid; grid-template-columns: 1fr 490px; gap: 10px; margin-top: 24px; }} .twf p {{ font-size: 20px; line-height: 1.4; color: {SUB}; }} .twf p b {{ color: {INK}; }}
@@ -486,7 +520,7 @@ svg.bka {{ position: absolute; left: 0; top: 0; overflow: visible; }}
 .n8 {{ left: 78px; top: 1082px; font-size: 27px; transform: rotate(-1.5deg); }}
 """
 
-SLIDES = [s1, s2, s3, s4, s5, s6, s7, s8]
+SLIDES = [s1, s2, s3, s4, s5, s6, s7, s8, s9]
 
 
 def main():
@@ -509,7 +543,13 @@ def main():
         if bad: print("OVERFLOW (slide, gap px):", bad)
         for i, s in enumerate(pg.query_selector_all("section.s"), 1):
             s.screenshot(path=os.path.join(OUT, f"e06_slide{i}.png"))
-        pg.pdf(path=os.path.join(OUT, "LA_Credit_Files_E06.pdf"), width="1080px", height="1350px", print_background=True)
+        # LinkedIn's converter misdraws soft gradients in vector PDFs, so each page is one flat 2x image
+        import io
+        from PIL import Image
+        hd = br.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=2)
+        hd.goto("file://" + path); hd.wait_for_timeout(800); hd.evaluate("document.fonts.ready")
+        ims = [Image.open(io.BytesIO(e.screenshot())).convert("RGB") for e in hd.query_selector_all("section.s")]
+        ims[0].save(os.path.join(OUT, "LA_Credit_Files_E06.pdf"), save_all=True, append_images=ims[1:], resolution=192, quality=95, subsampling=0, title="Scrooge was a private lender | LA Credit Files 06", author="Prateek Shendre")
         br.close()
     print("built", len(SLIDES), "slides")
 

@@ -77,6 +77,7 @@ def main():
     now = [r for r in PANEL if r["date"] == S26 and performing(r)]
     present = {"n": len(now), "principal": round(sum(r["dpar"] for r in now), 1),
                "by_signs": [sum(signs(r) == s for r in now) for s in range(4)],
+               "by_price": {"healthy": sum(r["mark"] >= 98 for r in now), "slipping": sum(95 <= r["mark"] < 98 for r in now), "trouble": sum(r["mark"] < 95 for r in now)},
                "below98": {}}
     for d in (D24, D25, S26):
         g = [r for r in PANEL if r["date"] == d and performing(r) and r["mark"] < 98]

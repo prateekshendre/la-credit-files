@@ -2,12 +2,12 @@
  "date": "2026-09-30",
  "performing_positions": 935,
  "performing_principal": 36309.0,
- "below98_principal": 10148.1,
+ "below98_principal": 10127.4,
  "by_tells": [
   {
    "tells": 0,
-   "n": 637,
-   "par": 23456.1
+   "n": 638,
+   "par": 23476.8
   },
   {
    "tells": 1,
@@ -16,8 +16,8 @@
   },
   {
    "tells": 2,
-   "n": 126,
-   "par": 5141.4
+   "n": 125,
+   "par": 5120.7
   },
   {
    "tells": 3,
@@ -31,7 +31,7 @@
   "principal": 2536.5,
   "fair_value": 2288.3,
   "cost": 2530.6,
-  "first_lien": 37,
+  "first_lien": 34,
   "pik_share": 0.876
  },
  "software": {
@@ -109,8 +109,8 @@
    {
     "tells": 0,
     "n": 1108,
-    "bad": 12,
-    "rate": 0.010830324909747292
+    "bad": 11,
+    "rate": 0.009927797833935019
    },
    {
     "tells": 1,
@@ -224,7 +224,7 @@
    "mark": 86.0,
    "pik_share": 0.302,
    "fv_vs_cost": -0.139,
-   "lien": "1L",
+   "lien": "2L",
    "software": true
   },
   {
@@ -294,7 +294,7 @@
    "mark": 84.0,
    "pik_share": 1.0,
    "fv_vs_cost": -0.16,
-   "lien": "1L",
+   "lien": "2L",
    "software": true
   },
   {
@@ -644,7 +644,7 @@
    "mark": 90.9,
    "pik_share": 1.0,
    "fv_vs_cost": -0.032,
-   "lien": "1L",
+   "lien": "2L",
    "software": false
   },
   {
@@ -746,8 +746,8 @@
  },
  "funnel": {
   "performing": 36309.0,
-  "one_plus": 12852.9,
-  "two_plus": 7678.0,
+  "one_plus": 12832.2,
+  "two_plus": 7657.3,
   "three": 2536.6
  }
 }

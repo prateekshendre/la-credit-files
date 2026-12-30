@@ -1,0 +1,386 @@
+{
+ "dates": [
+  "2024-12-31",
+  "2025-09-30",
+  "2025-12-31",
+  "2026-09-30"
+ ],
+ "house": {
+  "n": 935,
+  "healthy": 705,
+  "slipping": 103,
+  "trouble": 127,
+  "principal_bn": 36.3,
+  "below98": {
+   "2024-12-31": 165,
+   "2025-12-31": 172,
+   "2026-09-30": 230
+  }
+ },
+ "comeback": {
+  "nominees": [
+   {
+    "borrower": "Physician Partners, LLC",
+    "lender": "OBDC",
+    "start": 74.23,
+    "end": 99.28,
+    "gain": 25.0,
+    "principal_start": 17.9,
+    "principal_end": 17.9,
+    "path": [
+     66.5,
+     70.09,
+     74.23,
+     99.28
+    ]
+   },
+   {
+    "borrower": "Laboratories Bidco LLC and Laboratories Topco LLC",
+    "lender": "ARCC",
+    "start": 77.33,
+    "end": 100.0,
+    "gain": 22.7,
+    "principal_start": 66.6,
+    "principal_end": 68.4,
+    "path": [
+     80.11,
+     78.01,
+     77.33,
+     100.0
+    ]
+   },
+   {
+    "borrower": "Spanx, LLC",
+    "lender": "OCSL",
+    "start": 79.36,
+    "end": 98.49,
+    "gain": 19.1,
+    "principal_start": 18.2,
+    "principal_end": 4.2,
+    "path": [
+     99.86,
+     88.79,
+     79.36,
+     98.49
+    ]
+   },
+   {
+    "borrower": "Ten-X LLC",
+    "lender": "OCSL",
+    "start": 87.87,
+    "end": 98.75,
+    "gain": 10.9,
+    "principal_start": 19.4,
+    "principal_end": 19.3,
+    "path": [
+     90.0,
+     87.75,
+     87.87,
+     98.75
+    ]
+   },
+   {
+    "borrower": "LJ Perimeter Buyer, Inc. and LJ Perimeter Co-Invest, L.P.",
+    "lender": "ARCC",
+    "start": 93.08,
+    "end": 100.0,
+    "gain": 6.9,
+    "principal_start": 39.0,
+    "principal_end": 38.8,
+    "path": [
+     96.19,
+     92.09,
+     93.08,
+     100.0
+    ]
+   },
+   {
+    "borrower": "Pelican Products, Inc.",
+    "lender": "ARCC",
+    "start": 91.96,
+    "end": 98.88,
+    "gain": 6.9,
+    "principal_start": 62.2,
+    "principal_end": 62.3,
+    "path": [
+     91.88,
+     87.94,
+     91.96,
+     98.88
+    ]
+   }
+  ],
+  "below95": {
+   "n": 150,
+   "back": 12
+  }
+ },
+ "poker": [
+  {
+   "borrower": "Kaseya Inc.",
+   "lender": "OCSL",
+   "start": 98.13,
+   "end": 56.57,
+   "stopped_paying": false,
+   "principal": 16.43,
+   "signs": 0
+  },
+  {
+   "borrower": "Terraboost Media Operating Company, LLC",
+   "lender": "TCPC",
+   "start": 98.0,
+   "end": 60.4,
+   "stopped_paying": true,
+   "principal": 13.36,
+   "signs": 1
+  },
+  {
+   "borrower": "Flinn Scientific, Inc. and WCI-Quantum Holdings, Inc.",
+   "lender": "ARCC",
+   "start": 98.92,
+   "end": 77.92,
+   "stopped_paying": true,
+   "principal": 46.2,
+   "signs": 0
+  },
+  {
+   "borrower": "NAS, LLC and Nationwide Marketing Group, LLC",
+   "lender": "ARCC",
+   "start": 100.0,
+   "end": 83.46,
+   "stopped_paying": true,
+   "principal": 11.5,
+   "signs": 0
+  },
+  {
+   "borrower": "UserZoom Technologies, Inc.",
+   "lender": "ARCC",
+   "start": 98.28,
+   "end": 82.89,
+   "stopped_paying": false,
+   "principal": 5.8,
+   "signs": 0
+  },
+  {
+   "borrower": "ATI Restoration, LLC",
+   "lender": "ARCC",
+   "start": 100.0,
+   "end": 84.92,
+   "stopped_paying": false,
+   "principal": 99.9,
+   "signs": 0
+  },
+  {
+   "borrower": "Speedstar Holding LLC",
+   "lender": "KBDC",
+   "start": 98.51,
+   "end": 83.98,
+   "stopped_paying": false,
+   "principal": 6.7,
+   "signs": 0
+  },
+  {
+   "borrower": "e-Discovery Acquireco, LLC (Reveal)",
+   "lender": "TCPC",
+   "start": 100.93,
+   "end": 87.68,
+   "stopped_paying": false,
+   "principal": 5.9,
+   "signs": 0
+  },
+  {
+   "borrower": "Applause App Quality, Inc.",
+   "lender": "TCPC",
+   "start": 99.46,
+   "end": 87.15,
+   "stopped_paying": false,
+   "principal": 13.34,
+   "signs": 0
+  },
+  {
+   "borrower": "Xactly Corporation",
+   "lender": "TCPC",
+   "start": 100.0,
+   "end": 89.9,
+   "stopped_paying": false,
+   "principal": 14.67,
+   "signs": 0
+  }
+ ],
+ "longest_falls": [
+  {
+   "borrower": "Loparex Midco B.V.",
+   "start": 88.8,
+   "end": 4.0
+  },
+  {
+   "borrower": "Convey Health Solutions, Inc.",
+   "start": 81.0,
+   "end": 9.5
+  },
+  {
+   "borrower": "PVHC Holding Corp.",
+   "start": 95.0,
+   "end": 25.5
+  },
+  {
+   "borrower": "Kaseya Inc.",
+   "start": 98.1,
+   "end": 56.6
+  },
+  {
+   "borrower": "Terraboost Media Operating Company, LLC",
+   "start": 98.0,
+   "end": 60.4
+  }
+ ],
+ "tab": {
+  "dates": [
+   "2024-12-31",
+   "2025-09-30",
+   "2025-12-31",
+   "2026-09-30"
+  ],
+  "principal": [
+   12.521,
+   13.832,
+   14.282,
+   15.659
+  ],
+  "price": [
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "shares_value": [
+   11.132,
+   8.963,
+   6.114,
+   0.235
+  ],
+  "shares_cost": 22.33,
+  "pik_principal": [
+   12.521,
+   13.832,
+   14.282,
+   15.659
+  ],
+  "second_lien": {
+   "lender": "ARCC",
+   "principal": 9.7,
+   "value": 7.3,
+   "price": 75.3,
+   "non_accrual": true
+  }
+ },
+ "supporting": {
+  "at_least_cost": {
+   "n": 211,
+   "bad": 1,
+   "n98": 198,
+   "bad98": 1,
+   "rate": 0.0047
+  },
+  "half_to_cost": {
+   "n": 69,
+   "bad": 6,
+   "n98": 49,
+   "bad98": 3,
+   "rate": 0.087
+  },
+  "under_half": {
+   "n": 28,
+   "bad": 8,
+   "n98": 8,
+   "bad98": 2,
+   "rate": 0.2857
+  }
+ },
+ "drama": {
+  "decopac": {
+   "lender": "ARCC",
+   "path": [
+    100.0,
+    100.0,
+    100.0,
+    100.0
+   ],
+   "principal": 139.1
+  },
+  "bakemark": {
+   "lender": "OBDC",
+   "path": [
+    100.0,
+    96.0,
+    80.5,
+    60.25
+   ],
+   "principal": 28.0
+  },
+  "critics": {
+   "ARCC": 71.19,
+   "OBDC": 60.25
+  }
+ },
+ "vote": {
+  "A": {
+   "borrower": "Reddy Ice LLC",
+   "lender": "ARCC",
+   "principal": 320.5,
+   "price": 99.0,
+   "non_accrual": false
+  },
+  "B": {
+   "borrower": "Blast Bidco Inc. (dba Bazooka Candy Brands)",
+   "lender": "OBDC",
+   "principal": 37.1,
+   "price": 99.3,
+   "non_accrual": false
+  },
+  "C": {
+   "borrower": "Chess.com LLC and Squares Aggregator, LP",
+   "lender": "ARCC",
+   "principal": 55.7,
+   "price": 98.0,
+   "non_accrual": false
+  },
+  "D": {
+   "borrower": "Jones Fish Hatcheries & Distributors, LLC and Pond Management Group Holdings, LLC",
+   "lender": "ARCC",
+   "principal": 23.3,
+   "price": 100.0,
+   "non_accrual": false
+  },
+  "E": {
+   "borrower": "Eternal Buyer, LLC (dba Wedgewood Weddings)",
+   "lender": "OBDC",
+   "principal": 34.6,
+   "price": 99.7,
+   "non_accrual": false
+  },
+  "F": {
+   "borrower": "American Soccer Company, Incorporated (SCORE)",
+   "lender": "KBDC",
+   "principal": 13.7,
+   "price": 103.3,
+   "non_accrual": true
+  }
+ },
+ "blooper": {
+  "filing": "Kayne Anderson BDC, Form 10-Q, Sep 30, 2026, SEC R page R7",
+  "borrower": "Alcami Corporation",
+  "line": "First lien senior secured delayed draw loan, 9.41%, due 12/21/2029",
+  "principal": 6439000,
+  "cost": 6439000,
+  "fair_value_tag": 6439,
+  "went_bad": [
+   81,
+   80
+  ],
+  "below98_today": [
+   231,
+   230
+  ]
+ }
+}
